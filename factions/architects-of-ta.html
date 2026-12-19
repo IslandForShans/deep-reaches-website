@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Reaches — The Architects of Ta</title>
+    <base href="../">
+    <link rel="icon" type="image/x-icon" href="images/faction-pack-icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="starfield"></div>
+    <div class="nebula"></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <nav class="site-menu" id="site-menu" aria-label="Site sections">
+        <a class="active" href="index.html">Factions</a>
+        <a class="" href="relics.html">Relics</a>
+        <a class="" href="explores.html">Explores</a>
+    </nav>
+    <div class="site-wrapper">
+        <header>
+            <p class="header-ornament">✦ Fan Expansion ✦</p>
+            <h1>Deep Reaches</h1>
+            <p class="subtitle">
+                A fan expansion for Twilight Imperium 4th Edition
+            </p>
+            <div class="header-divider">
+                <div class="diamond"></div>
+            </div>
+        </header>
+        <nav class="faction-nav">
+        <a class="faction-tab" href="factions/architects-of-ta.html">The Architects of Ta</a>
+        <a class="faction-tab" href="factions/ashen-legion.html">The Ashen Legion</a>
+        <a class="faction-tab" href="factions/ossyra.html">The Choir of Ossyra</a>
+        <a class="faction-tab" href="factions/crystellum.html">The Crystellum</a>
+        <a class="faction-tab" href="factions/deep.html">The Deep</a>
+        <a class="faction-tab" href="factions/dreaming-throne.html">The Dreaming Throne</a>
+        <a class="faction-tab" href="factions/iron-tide.html">The Iron Tide</a>
+        <a class="faction-tab" href="factions/jnahfa-bloom.html">The J'nahfa Bloom</a>
+        <a class="faction-tab" href="factions/netrunners.html">The Kha'Zyrr Net-Runners</a>
+        <a class="faction-tab" href="factions/migo.html">Mi-Go Yth</a>
+        <a class="faction-tab" href="factions/natau.html">The Natau Priesthood</a>
+        <a class="faction-tab" href="factions/valhavn.html">The Valhavn Star-Reavers</a>
+    </nav><main class="faction-display"><div class="faction-panel active" id="panel-architects">
+                <div class="faction-hero" style="--faction-color: rgba(184, 139, 31, 0.12)">
+                    <div class="faction-hero-inner">
+                        <img src="images/ta-icon-final.png" width="375px">
+                        <h2 class="faction-name">The Architects of Ta</h2>
+                        <p class="faction-quote">"All by the grand design. — Adi"</p>
+                        <div class="faction-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">Commodities</span><span class="stat-value">3</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Home System</span><span class="stat-value">Ta</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Starting Tech</span><span class="stat-value">Choose 1 of the
+                                    following:
+                                    <span class="tech-badge tech-blue">Dark Energy Tap</span>
+                                    <span class="tech-badge tech-yellow">Scanlink Drone Network</span>
+                                    <span class="tech-badge tech-green">Psychoarchaeology</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card-title">Faction Abilities</div>
+                        <div class="ability-block">
+                            <div class="ability-name">Planetary Reconfiguration</div>
+                            <div class="ability-text">
+                                <strong>After you explore a planet:</strong><br><br>You may attach any 1 of your
+                                designs from your reinforcements to
+                                that planet if it does not already have one. When you lose
+                                control of a planet with a design attached to it, return that card
+                                to your reinforcements. Designs do not count as attachments
+                                for the purposes of scoring objectives.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Perfect Architecture</div>
+                            <div class="ability-text">
+                                <strong>When you explore a planet that has an attachment or contains 1 or more of your
+                                    structures:</strong><br><br>You may draw 1 additional card; choose 1 to resolve and
+                                discard the rest.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">Home System</div>
+                        <div class="home-system">
+                            <div class="planet-block">
+                                <img src="planets/Ta.png" style="width: 150px; height: 150px;">
+                                <div class="planet-name">Ta</div>
+                                <div class="planet-values">
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-resource-label">Res</span><span class="planet-val-num">3</span>
+                                    </div>
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-influence-label">Inf</span><span class="planet-val-num">3</span>
+                                    </div>
+                                </div>
+                                <p class="planet-flavor">
+                                    "The planet is covered in golden hexagonal structures.
+                                    These structures are the Cities of the Architects, built
+                                    with efficiency in mind. Every angle, every measurement is
+                                    precise and exact, nothing is wasted in its form."
+                                </p>
+                            </div>
+                        </div>
+                        <br />
+                        <div class="card-title">Promissory Note</div>
+                        <div class="promissory-card">
+                            <span class="timing-tag">Timing — Action</span>
+                            <div class="promissory-note-name">
+                                Advanced Structural Engineering
+                            </div>
+                            <div class="ability-text">
+                                Attach this card to a non-home planet you control. This planet
+                                gains PRODUCTION equal to its resource value as if it were a unit.
+                                <div class="unit-abilities">
+                                    <span class="unit-ability-tag">Production X</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card-title">Unique Units</div>
+                        <div class="unit-block">
+                            <div class="unit-name">Worldshaper</div>
+                            <div class="unit-type">Flagship</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">8</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">5×2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Move</span><span class="unit-stat-val">1</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Capacity</span><span class="unit-stat-val">4</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Sustain Damage</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                1 planet you control in this system has its resource and influence values increased by 1, and 1 planet controlled by another player in this system has its resource and influence values reduced by 1.
+                            </div>
+                        </div>
+                        <div class="unit-block mech-unit">
+                            <div class="unit-name">Valuator</div>
+                            <div class="unit-type">Mech</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">6</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Sustain Damage</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                <strong><em>DEPLOY:</em></strong>
+                                <br><br>When you attach a card to a planet, you may spend
+                                1 resource to place a mech on that
+                                planet.
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">Technologies</div>
+                        <div class="tech-block tech-yellow" style="margin-top: 12px">
+                            <div class="tech-name">Quantum Restructuring</div>
+                            <div class="tech-prereq">
+                                Prerequisites: [<img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite"><img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite">] — ACTION
+                            </div>
+                            <div class="tech-text">
+                                Exhaust this card to choose a planet you control that has an attachment. Place 1 structure
+                                from your reinforcements on that planet.
+                            </div>
+                        </div>
+                        <div class="tech-block tech-green">
+                            <div class="tech-name">Resource Optimization</div>
+                            <div class="tech-prereq">
+                                Prerequisites: [<img class="tech-prereq-icon tech-prereq-green" src="images/green-tech.png" alt="green prerequisite"><img class="tech-prereq-icon tech-prereq-green" src="images/green-tech.png" alt="green prerequisite">]
+                            </div>
+                            <div class="tech-text">
+                                <strong>At the end of your turn:</strong><br><br>You may exhaust this card and 1 planet
+                                you control to ready 1
+                                other planet you control. If that planet has an ability card, you may ready it as well.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid three-col">
+                    <div class="card agent-card">
+                        <img src="leaders/TaAgent.png">
+                        <div class="card-title">Agent — Len</div>
+                        <div class="ability-name" style="margin-bottom: 8px">
+                            Appraiser
+                        </div>
+                        <div class="ability-text">
+                            <strong><em>After a player explores a planet:</em></strong><br><br>You may exhaust this card to allow that player to reveal 2 additional cards from that planet’s exploration deck. If one of the revealed cards is an attachment, they may attach it to that planet and discard the other card. Otherwise, they discard both cards.
+                        </div>
+                        <div class="ability-flavor">
+                            "Commissioned architectural work from the Ta is always delivered in a very timely manner."
+                        </div>
+                    </div>
+                    <div class="card commander-card">
+                        <img src="leaders/TaCommander.png">
+                        <div class="card-title">Commander — Zul</div>
+                        <div class="ability-name" style="margin-bottom: 8px">
+                            Grand Architect
+                        </div>
+                        <div class="ability-text">
+                            <em>Unlock: Control 4 planets that have an attachment.</em><br><br><strong>When you explore
+                                a
+                                planet:</strong><br><br>Gain 1 commodity. If the explored planet has an attachment, you
+                            may
+                            convert that commodity to a trade good.
+                        </div>
+                        <div class="ability-flavor">
+                            "Sometimes, the extreme efficiency perfected by the Ta yields
+                            more than planned."
+                        </div>
+                    </div>
+                    <div class="card hero-card">
+                        <img src="leaders/TaHero.png">
+                        <div class="card-title">Hero — Zat</div>
+                        <div class="ability-name" style="margin-bottom: 8px; text-align: center;">
+                            Architect Savant <br>· <br>Planetary Revaluation — Perfect Efficiency
+                        </div>
+                        <div class="ability-text">
+                            <strong><em>ACTION:</em></strong><br><br>Attach the Grand Design card to a planet in your
+                            home system. Explore
+                            and ready it. Then, purge
+                            this card.
+                        </div>
+                        <div class="ability-flavor">
+                            "Nothing wasted. Nothing unused. Zat smiled at their masterpiece. A factory capable of
+                            outputting double what was put in was no small feat."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid full">
+                    <div class="breakthrough-card">
+                        <div class="card-title">Breakthrough</div>
+                        <div class="breakthrough-name">Safe Havens</div>
+                        <span class="synergy-tag">Synergy — <span class="synergy-icons"><img class="synergy-pair-icon" src="images/SynergyGreenLeft.png" alt="green synergy"><img class="synergy-pair-icon" src="images/SynergyRedRight.png" alt="red synergy"></span></span>
+                        <div class="ability-text">
+                            <strong><em>ACTION:</em></strong>
+                            <br><br>Once per action, when you exhaust a planet that has an attachment, you may place
+                            1 infantry from your reinforcements on that planet.<br><br>When another player commits units
+                            to a
+                            planet you control, if that planet has an attachment, you may exhaust this card to force
+                            your ground forces into coexistence on that planet. That combat ends in a draw.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card faction-components-card">
+                        <div class="card-title">Designs and Worldshaper Cards</div>
+                        <div class="ability-block">
+                            <div class="ability-name">Transpose</div>
+                            <div class="ability-text">
+                                <strong>Attach this card to any non-home planet:</strong>
+                                <br><br>This planet's
+                                resource and influence values are swapped.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Abundance</div>
+                            <div class="ability-text">
+                                <strong>Attach this card to any non-home planet:</strong>
+                                <br><br>This planet's
+                                resource value is increased by 2.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Prestige</div>
+                            <div class="ability-text">
+                                <strong>Attach this card to any non-home planet:</strong>
+                                <br><br>This planet's
+                                influence value is increased by 2.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Grand Design — Pinnacle</div>
+                            <div class="ability-text">
+                                <strong>Attach this card to a planet in your home system:</strong>
+                                <br><br>This
+                                planet's resource and influence values are
+                                doubled and it is treated as having all 3 planet traits.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Worldshaper Card</div>
+                            <div class="ability-text">
+                                <strong>Attach this card to a planet you control in the same system
+                                    as your flagship:</strong>
+                                <br><br>This planet's resource and influence values
+                                are increased by 1. This does not count as an attachment for the purposes of scoring
+                                objectives.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Worldshaper Card</div>
+                            <div class="ability-text">
+                                <strong>Attach this card to a planet of your choice that another
+                                    player controls in the same system as your flagship:</strong>
+                                <br><br>This
+                                planet's resource and influence values are decreased by 1. This does not count as an
+                                attachment for the purposes of scoring objectives.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Starting Fleet</div>
+                        <div class="starting-grid">
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Carrier
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                2 Cruisers
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                2 Fighters
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                3 Infantry
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 PDS
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Space Dock
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card monument-card">
+                    <div class="card-title">Monument</div>
+                    <div class="monument-subtitle">To be used with the Monuments+ expansion</div>
+                    <img class="monument-image" src="monuments/ta monument.png" alt="Architects of Ta monument">
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Lore</div>
+                    <div class="lore-text">
+                        The Architects of Ta hold a singular belief. The galaxy is not
+                        governed by chaos or fate, but by arrangement. Worlds fail because
+                        their elements are misaligned. Civilizations fracture because
+                        their priorities compete rather than converge. To the Architects,
+                        these conditions are not tragedies, but design flaws awaiting
+                        correction.<br /><br />Ta stands as the clearest expression of
+                        this doctrine. Its surface is shaped by vast golden structures
+                        arranged with exacting precision, each city planned as part of a
+                        unified planetary system. Nothing rises without purpose, and
+                        nothing persists without justification. Every corridor, district,
+                        and spire serves a calculated function, contributing to an
+                        equilibrium that leaves no excess and tolerates no waste.<br /><br />Among
+                        the Architects, authority is inseparable from evaluation.
+                        Governance is conducted through continuous assessment, where
+                        influence and productivity are measured, exchanged, and reshaped
+                        as circumstances demand. No world is bound to a permanent role. A
+                        center of culture may be restructured into a hub of output. A
+                        barren holding may be elevated into a seat of coordination.
+                        Stability is achieved not through tradition, but through constant
+                        refinement.<br /><br />For much of galactic history, the
+                        Architects remained observers and consultants, their practices
+                        tolerated but rarely embraced. Their insistence that even
+                        societies could be reorganized unsettled more sentimental powers.
+                        When old orders collapsed and long held structures gave way to
+                        uncertainty, the Architects recognized what others could not. The
+                        galaxy had entered a rare state of incompletion.<br /><br />Now,
+                        they move with deliberate purpose. New worlds are not just
+                        claimed, but assessed. Systems are altered to better serve the
+                        whole, their values reassigned and their functions clarified.
+                        Where restructuring is accepted, prosperity follows quickly.
+                        Where it is resisted, correction proceeds with patience rather
+                        than malice.<br /><br />To outsiders, the Architects of Ta appear
+                        cold, their willingness to use one world to perfect another
+                        difficult to reconcile. To the Architects, such judgments lack
+                        perspective. Harmony requires sacrifice. Progress requires intent.
+                        In time, they believe, every world will assume its proper
+                        place.<br /><br />All by the grand design.
+                    </div>
+                </div>
+                <section class="card faq-card">
+                    <div class="card-title">FAQ</div>
+                    <div class="ability-text">No faction-specific FAQ entries have been added yet.</div>
+                </section>
+            </div></main>
+        <footer>
+        <p>
+            ✦ Deep Reaches - A fan expansion for Twilight Imperium 4th Edition ✦
+        </p>
+        <p style="margin-top: 8px; font-size: 0.55rem">
+            This is a fan-made expansion. Twilight Imperium is a product of
+            Fantasy Flight Games.
+        </p>
+    </footer>
+    </div>
+    <script src="site.js"></script>
+</body>
+</html>

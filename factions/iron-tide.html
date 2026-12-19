@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Reaches — The Iron Tide</title>
+    <base href="../">
+    <link rel="icon" type="image/x-icon" href="images/faction-pack-icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="starfield"></div>
+    <div class="nebula"></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <nav class="site-menu" id="site-menu" aria-label="Site sections">
+        <a class="active" href="index.html">Factions</a>
+        <a class="" href="relics.html">Relics</a>
+        <a class="" href="explores.html">Explores</a>
+    </nav>
+    <div class="site-wrapper">
+        <header>
+            <p class="header-ornament">✦ Fan Expansion ✦</p>
+            <h1>Deep Reaches</h1>
+            <p class="subtitle">
+                A fan expansion for Twilight Imperium 4th Edition
+            </p>
+            <div class="header-divider">
+                <div class="diamond"></div>
+            </div>
+        </header>
+        <nav class="faction-nav">
+        <a class="faction-tab" href="factions/architects-of-ta.html">The Architects of Ta</a>
+        <a class="faction-tab" href="factions/ashen-legion.html">The Ashen Legion</a>
+        <a class="faction-tab" href="factions/ossyra.html">The Choir of Ossyra</a>
+        <a class="faction-tab" href="factions/crystellum.html">The Crystellum</a>
+        <a class="faction-tab" href="factions/deep.html">The Deep</a>
+        <a class="faction-tab" href="factions/dreaming-throne.html">The Dreaming Throne</a>
+        <a class="faction-tab" href="factions/iron-tide.html">The Iron Tide</a>
+        <a class="faction-tab" href="factions/jnahfa-bloom.html">The J'nahfa Bloom</a>
+        <a class="faction-tab" href="factions/netrunners.html">The Kha'Zyrr Net-Runners</a>
+        <a class="faction-tab" href="factions/migo.html">Mi-Go Yth</a>
+        <a class="faction-tab" href="factions/natau.html">The Natau Priesthood</a>
+        <a class="faction-tab" href="factions/valhavn.html">The Valhavn Star-Reavers</a>
+    </nav><main class="faction-display"><div class="faction-panel active" id="panel-irontide">
+                <div class="faction-hero" style="--faction-color: rgba(167, 112, 33, 0.14)">
+                    <div class="faction-hero-inner">
+                        <img src="images/iron-icon.png" width="150px">
+                        <h2 class="faction-name">The Iron Tide</h2>
+                        <p class="faction-quote">
+                            "We do not inherit our future. We forge it. — Grand Admiral
+                            Treshk, Supreme Chief"
+                        </p>
+                        <div class="faction-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">Commodities</span><span class="stat-value">3</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Home System</span><span class="stat-value">Kymore ·
+                                    Polaris</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Starting Tech</span><span class="stat-value">Choose 1 of the
+                                    following:
+                                    <span class="tech-badge tech-blue">Sling Relay</span>
+                                    <span class="tech-badge tech-red">Self-Assembly Routines</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card-title">Faction Abilities</div>
+                        <div class="ability-block">
+                            <div class="ability-name">Salvage Collectors</div>
+                            <div class="ability-text">
+                                <strong>Once per combat you are participating in, after 1 or more ships are
+                                    destroyed:</strong><br><br>Take a
+                                salvage card from your reinforcements of the same type as one of the destroyed units and
+                                place it face up in your play area.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Modifications</div>
+                            <div class="ability-text">
+                                <strong>During setup:</strong><br><br>Take the 6 salvage cards and place them in your
+                                reinforcements. While a salvage card is in your play area, the corresponding unit gains the
+                                abilities and values on that card, if they do not already have them.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Trade Secrets</div>
+                            <div class="ability-text">
+                                <strong>When you research a unit upgrade technology:</strong><br><br>You may discard 1 salvage card of that unit’s type to ignore all of that technology's prerequisites.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">Home System</div>
+                        <div class="home-system">
+                            <div class="planet-block">
+                                <img src="planets/kymore.png" style="width: 150px; height: 150px;">
+                                <div class="planet-name">Kymore</div>
+                                <div class="planet-values">
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-resource-label">Res</span><span class="planet-val-num">1</span>
+                                    </div>
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-influence-label">Inf</span><span class="planet-val-num">2</span>
+                                    </div>
+                                </div>
+                                <p class="planet-flavor">
+                                    "One giant city, the planet is covered in iron foundries.
+                                    Some say there never was a planet beneath the many layers of industrial machinery."
+                                </p>
+                            </div>
+                            <div class="planet-block">
+                                <img src="planets/polaris.png" style="width: 150px; height: 150px;">
+                                <div class="planet-name">Polaris</div>
+                                <div class="planet-values">
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-resource-label">Res</span><span class="planet-val-num">2</span>
+                                    </div>
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-influence-label">Inf</span><span class="planet-val-num">0</span>
+                                    </div>
+                                </div>
+                                <p class="planet-flavor">
+                                    “Strip mined so heavily it is now just a barren desert husk.”
+                                </p>
+                            </div>
+                        </div>
+                        <br />
+                        <div class="card-title">Promissory Note</div>
+                        <div class="promissory-card">
+                            <span class="timing-tag">Timing - At the start of a space combat against a player other than
+                                the Iron
+                                Tide player</span>
+                            <div class="promissory-note-name">Retrofitting</div>
+                            <div class="ability-text">
+                                You may replace 1 of your ships participating in that combat with a ship from your
+                                reinforcements that has a cost of 1 more than the replaced ship. At the end of this
+                                combat, return this promissory note to the Iron Tide player.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card-title">Unique Units</div>
+                        <div class="unit-block">
+                            <div class="unit-name">Iron Dominion</div>
+                            <div class="unit-type">Flagship</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">8</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">7×2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Move</span><span class="unit-stat-val">1</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Capacity</span><span class="unit-stat-val">3</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Sustain Damage</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                <strong>Once per combat round, after 1 of your other non-fighter ships is destroyed in
+                                    this
+                                    system:</strong><br><br>You may repair 1 of your damaged units in this system.
+                            </div>
+                        </div>
+                        <div class="unit-block">
+                            <div class="unit-name">Tideyard I</div>
+                            <div class="unit-type">Space Dock</div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">PRODUCTION 5</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                <strong><em>DEPLOY:</em></strong><br><br>At the end of your tactical action, you may
+                                remove 2 of your mechs from the
+                                active system to place this unit on a planet you control in that system. Up to 4
+                                fighters in this unit’s system do not count against your ships’ capacity.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">Technologies</div>
+                        <div class="tech-block">
+                            <div class="tech-name">Tideyard II</div>
+                            <div class="unit-type">Space Dock</div>
+                            <div class="tech-prereq">
+                                Prerequisites: [<img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite"><img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite">]
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">PRODUCTION 5</span>
+                            </div>
+                            <div class="tech-text">
+                                <strong><em>DEPLOY:</em></strong>
+                                <br><br>At the end of your tactical action, you may remove 2 of your mechs from the
+                                active system to place this unit on a planet you control in that system. Up to 8
+                                fighters in this unit’s system do not count against your ships’ capacity.
+                            </div>
+                        </div>
+                        <div class="tech-block tech-yellow">
+                            <div class="tech-name">Modular Fleet</div>
+                            <div class="tech-prereq">
+                                Prerequisites: [<img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite">]
+                            </div>
+                            <div class="tech-text">
+                                <strong>At the start of your turn:</strong><br><br>You may choose 1 of your non-fighter
+                                ships on the game board. Spend resources equal to half the
+                                difference between that ship’s cost and the cost of another non-fighter ship in your
+                                reinforcements with a higher cost than the chosen ship to replace the chosen ship with
+                                that ship.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid three-col">
+                    <div class="card agent-card">
+                        <img src="leaders/IronAgent.png">
+                        <div class="card-title">Agent — Shipwright Kastel</div>
+                        <div class="ability-name" style="margin-bottom: 8px">
+                            Master of Supply
+                        </div>
+                        <div class="ability-text">
+                            <strong><em>ACTION:</em></strong>
+                            <br><br>Choose a player and exhaust this card. That player may produce 1 unit in a system that contains one of their units with PRODUCTION. If that player was another player, you may produce that unit in a system containing your ships for half its cost, rounded up.
+                        </div>
+                        <div class="ability-flavor">
+                            "Waste nothing. Delay nothing. A single idle second can cost a
+                            war."
+                        </div>
+                    </div>
+                    <div class="card commander-card">
+                        <img src="leaders/IronCommander.png">
+                        <div class="card-title">Commander — Captain Vakros</div>
+                        <div class="ability-name" style="margin-bottom: 8px">
+                            Master of Logistics
+                        </div>
+                        <div class="ability-text">
+                            <em>Unlock: Have 10 PRODUCTION in a single system.</em><br><br>Your mechs do not count
+                            against capacity when being transported or when in a space area that contains 1 or more of
+                            your ships with capacity.<br><br>While your mechs are in the space area of a system they
+                            have
+                            PRODUCTION 1.
+                        </div>
+                        <div class="ability-flavor">"Steel bends. Will does not."</div>
+                    </div>
+                    <div class="card hero-card">
+                        <img src="leaders/IronHero.png">
+                        <div class="card-title">Hero — Admiral Thalen</div>
+                        <div class="ability-name" style="margin-bottom: 8px; text-align: center;">
+                            Master of Iron <br>· <br>HYPER FORGE — MECHA PRIME
+                        </div>
+                        <div class="ability-text">
+                            <strong><em>ACTION:</em></strong>
+                            <br><br>Ready each planet that contains one of your units with PRODUCTION. Then, resolve
+                            PRODUCTION in one of those systems.
+                        </div>
+                        <div class="ability-flavor">
+                            "The stars will remember the Iron Tide. The galaxy will remember
+                            the drowning."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid full">
+                    <div class="breakthrough-card">
+                        <div class="card-title">Breakthrough</div>
+                        <div class="breakthrough-name">Hyperstatic Relays</div>
+                        <span class="synergy-tag">Synergy — <span class="synergy-icons"><img class="synergy-pair-icon" src="images/SynergyYellowLeft.png" alt="yellow synergy"><img class="synergy-pair-icon" src="images/SynergyGreenRight.png" alt="green synergy"></span></span>
+                        <div class="ability-text">
+                            <strong><em>ACTION:</em></strong>
+                            <br><br>Exhaust this card to choose a system that contains 1 or more of your command tokens and your units; resolve 1 of those units' PRODUCTION abilities in that system. You may reduce the combined cost of the produced units by the number of your units with PRODUCTION in that system, up to a maximum of 3.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card-title">Salvage Cards</div>
+                        <div class="ability-block">
+                            <div class="ability-name">War Sun</div>
+                            <div class="ability-text">
+                                When you use this unit’s BOMBARDMENT ability, you may roll against each planet in its
+                                system.
+                                <div class="unit-stats">
+                                    <div class="unit-stat">
+                                        <span class="unit-stat-label">Cost</span>
+                                        <span class="unit-stat-val">-2</span>
+                                    </div>
+                                    <div class="unit-stat">
+                                        <span class="unit-stat-label">Move</span>
+                                        <span class="unit-stat-val">+1</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Flagship</div>
+                            <div class="ability-text">
+                                This unit gains the SPACE CANNON, BOMBARDMENT, and ANTI-FIGHTER BARRAGE unit abilities with a value of 6.
+                                <div class="unit-stats">
+                                    <div class="unit-stat">
+                                        <span class="unit-stat-label">Move</span>
+                                        <span class="unit-stat-val">+1</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Dreadnought</div>
+                            <div class="ability-text">
+                                When you roll for this unit’s BOMBARDMENT ability, apply +1 to its BOMBARDMENT value for each planet in this unit’s system.
+                                <div class="unit-stats">
+                                    <div class="unit-stat">
+                                        <span class="unit-stat-label">Capacity</span>
+                                        <span class="unit-stat-val">+1</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Carrier</div>
+                            <div class="ability-text">
+                                While you are the active player, this unit may ignore the effects of non-supernova
+                                anomalies.
+                                <div class="unit-stats">
+                                    <div class="unit-stat">
+                                        <span class="unit-stat-label">Combat</span>
+                                        <span class="unit-stat-val">+1</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Cruiser</div>
+                            <div class="ability-text">
+                                This unit gains SPACE CANNON 8.
+                                <div class="unit-stats">
+                                    <div class="unit-stat">
+                                        <span class="unit-stat-label">Cost</span>
+                                        <span class="unit-stat-val">-1</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Destroyer</div>
+                            <div class="ability-text">
+                                During the Anti-Fighter Barrage step of a space combat in a system adjacent to this
+                                unit's system, you may use the ANTI-FIGHTER BARRAGE ability of 1 of your units of this
+                                type in this system.
+                                <div class="unit-stats">
+                                    <div class="unit-stat">
+                                        <span class="unit-stat-label">Combat</span>
+                                        <span class="unit-stat-val">+1</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Starting Fleet</div>
+                        <div class="starting-grid">
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Carrier
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Dreadnought
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                2 Fighters
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Infantry
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                2 Mechs
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Space Dock
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card monument-card">
+                    <div class="card-title">Monument</div>
+                    <div class="monument-subtitle">To be used with the Monuments+ expansion</div>
+                    <img class="monument-image" src="monuments/iron monument.png" alt="Iron Tide monument">
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Lore</div>
+                    <div class="lore-text">
+                        From the depths of the Lodra system rises a civilization forged
+                        not from conquest or divine mandate, but from the desperate
+                        ingenuity of those who refused to die. The people of the planet
+                        Kymore, if the term "planet" still applies to that vast sphere of
+                        iron and industry, have built their entire existence around a
+                        single, unshakeable truth: survival belongs to those who can forge
+                        it with their own hands.<br /><br />Millennia ago, the ancestors
+                        of the Iron Tide arrived at Kymore as refugees, their colony
+                        ships failing, their options exhausted. What they found was not
+                        salvation but a challenge: a barren, metal-rich world that
+                        offered nothing but raw materials and the opportunity to use
+                        them. They cannibalized their dying fleet, built the first
+                        foundries, and began the work that would never truly end.
+                        Generation after generation, they built upon what came before,
+                        until the original surface of Kymore disappeared beneath layers
+                        of cities, factories, and the endless monotony of
+                        production.<br /><br />The Iron Tide is governed by those who
+                        have proven themselves through measurable achievement in
+                        production, logistics, and military coordination. Their Commander
+                        in Chief holds authority not through birth or election, but
+                        through demonstrated excellence in expanding the capabilities of
+                        their civilization. Every citizen serves in the foundries and the
+                        military, learning the twin disciplines that define their
+                        culture: the precision of manufacturing and the resilience
+                        required to protect it.<br /><br />They do not view themselves as
+                        conquerors or crusaders. The Iron Tide seeks something both
+                        simpler and more profound: security that cannot be revoked,
+                        resources that cannot be denied, and recognition as a power that
+                        cannot be ignored or dismissed. They have learned, through
+                        centuries of struggle on an unforgiving world, that survival is
+                        never guaranteed. It must be built, maintained, and defended with
+                        absolute commitment.<br /><br />The galaxy offers what Kymore
+                        never could: room to expand, resources beyond measure, and the
+                        possibility of a future not constrained by the limitations of a
+                        single industrialized world. But expansion brings risk. The Iron
+                        Tide must venture beyond their foundries, beyond the systems they
+                        know and control, into a galaxy where other civilizations possess
+                        strength that might rival or exceed their own.<br /><br />This
+                        possibility does not deter them. The people of Kymore transformed
+                        a hostile rock into a thriving civilization through discipline,
+                        innovation, and the unwavering belief that proper organization
+                        can overcome any obstacle. They will approach the galaxy with the
+                        same methodology that built their world: careful planning,
+                        efficient execution, and the understanding that every setback is
+                        merely a problem to be solved through better engineering.<br /><br />The
+                        Iron Tide advances not with the fury of zealots but with the
+                        steady, inexorable momentum of a perfectly maintained machine.
+                        They offer partnership to those who share their values of
+                        reliability and mutual benefit. They offer destruction to those
+                        who threaten what they have built. And they offer no apologies
+                        for either, because the people of Kymore learned long ago that
+                        the galaxy respects strength, competence, and the will to persist
+                        when others would falter.<br /><br />They do not inherit their
+                        future. They forge it. And they will not stop forging until the
+                        entire galaxy recognizes what the foundries of Kymore have always
+                        known: that civilization belongs to those with the skill to build
+                        it and the strength to defend it.
+                    </div>
+                </div>
+                <section class="card faq-card">
+                    <div class="card-title">FAQ</div>
+                    <div class="ability-block">
+                        <div class="ability-name">What happens to salvage cards when they are discarded?</div>
+                        <div class="ability-text">They are placed back into your reinforcements with the other salvage cards not yet gained.</div>
+                    </div>
+                    <div class="ability-block">
+                        <div class="ability-name">Is modular fleet's discount rounded up or down?</div>
+                        <div class="ability-text">It is half the difference between the cost of the units, rounded up.</div>
+                    </div>
+                </section>
+            </div></main>
+        <footer>
+        <p>
+            ✦ Deep Reaches - A fan expansion for Twilight Imperium 4th Edition ✦
+        </p>
+        <p style="margin-top: 8px; font-size: 0.55rem">
+            This is a fan-made expansion. Twilight Imperium is a product of
+            Fantasy Flight Games.
+        </p>
+    </footer>
+    </div>
+    <script src="site.js"></script>
+</body>
+</html>

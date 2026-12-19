@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Reaches — Mi-Go Yth</title>
+    <base href="../">
+    <link rel="icon" type="image/x-icon" href="images/faction-pack-icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="starfield"></div>
+    <div class="nebula"></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <nav class="site-menu" id="site-menu" aria-label="Site sections">
+        <a class="active" href="index.html">Factions</a>
+        <a class="" href="relics.html">Relics</a>
+        <a class="" href="explores.html">Explores</a>
+    </nav>
+    <div class="site-wrapper">
+        <header>
+            <p class="header-ornament">✦ Fan Expansion ✦</p>
+            <h1>Deep Reaches</h1>
+            <p class="subtitle">
+                A fan expansion for Twilight Imperium 4th Edition
+            </p>
+            <div class="header-divider">
+                <div class="diamond"></div>
+            </div>
+        </header>
+        <nav class="faction-nav">
+        <a class="faction-tab" href="factions/architects-of-ta.html">The Architects of Ta</a>
+        <a class="faction-tab" href="factions/ashen-legion.html">The Ashen Legion</a>
+        <a class="faction-tab" href="factions/ossyra.html">The Choir of Ossyra</a>
+        <a class="faction-tab" href="factions/crystellum.html">The Crystellum</a>
+        <a class="faction-tab" href="factions/deep.html">The Deep</a>
+        <a class="faction-tab" href="factions/dreaming-throne.html">The Dreaming Throne</a>
+        <a class="faction-tab" href="factions/iron-tide.html">The Iron Tide</a>
+        <a class="faction-tab" href="factions/jnahfa-bloom.html">The J'nahfa Bloom</a>
+        <a class="faction-tab" href="factions/netrunners.html">The Kha'Zyrr Net-Runners</a>
+        <a class="faction-tab" href="factions/migo.html">Mi-Go Yth</a>
+        <a class="faction-tab" href="factions/natau.html">The Natau Priesthood</a>
+        <a class="faction-tab" href="factions/valhavn.html">The Valhavn Star-Reavers</a>
+    </nav><main class="faction-display"><div class="faction-panel active" id="panel-migo">
+        <div class="faction-hero" style="--faction-color: rgba(151, 112, 73, 0.13)">
+            <div class="faction-hero-inner">
+                <img src="images/migo-icon.png" width="150px">
+                <h2 class="faction-name">Mi-Go Yth</h2>
+                <p class="faction-quote">“Y’th n’gha vorr-khal. Kthuun na’ghai, zhroth na y’gol.” — Khal’Yth</p>
+                <div class="faction-stats">
+                    <div class="stat-item"><span class="stat-label">Commodities</span><span class="stat-value">3</span>
+                    </div>
+                    <div class="stat-item"><span class="stat-label">Home System</span><span
+                            class="stat-value">Yuggoth</span></div>
+                    <div class="stat-item"><span class="stat-label">Starting Tech</span><span
+                            class="stat-value">None</span></div>
+                </div>
+            </div>
+        </div>
+        <div class="section-grid">
+            <div class="card">
+                <div class="card-title">Faction Abilities</div>
+                <div class="ability-block">
+                    <div class="ability-name">Harvest</div>
+                    <div class="ability-text"><strong>After you gain control of a planet that has a technology
+                            specialty:</strong><br><br>Gain
+                        the corresponding harvest card and place it in your play area. Any time you control no planets
+                        that have a technology specialty that matches a harvest card in your play area, return that
+                        harvest card to your reinforcements.</div>
+                </div>
+                <div class="ability-block">
+                    <div class="ability-name">Pseudomorphism</div>
+                    <div class="ability-text"><strong>When you spend resources to research
+                            technology:</strong><br><br>If you exhaust a planet
+                        to use its technology specialty to ignore any prerequisites, you may reduce the spent resources
+                        by that planet’s influence value. </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-title">Home System</div>
+                <div class="home-system">
+                    <div class="planet-block">
+                        <img src="planets/yuggoth.png" width="150px" height="150px">
+                        <div class="planet-name">Yuggoth</div>
+                        <div class="planet-values">
+                            <div class="planet-val"><span class="planet-val-label planet-resource-label">Res</span><span
+                                    class="planet-val-num">2</span></div>
+                            <div class="planet-val"><span class="planet-val-label planet-influence-label">Inf</span><span
+                                    class="planet-val-num">4</span></div>
+                            <img class="planet-specialty-icon" src="images/legendary.png" alt="Legendary planet">
+                            <img class="planet-specialty-icon" src="images/green-tech.png" alt="Green technology specialty">
+                        </div>
+                        <p class="planet-flavor">“Yuggoth kha’thuun. N’gha
+                            yth, n’gha vorr, n’gha keth.”</p>
+                        <div class="planet-legendary-ability">
+                            <div class="planet-legendary-ability-name"><span class="legendary-ability-icon" aria-label="Legendary ability icon"></span><span>Cerebral Archive</span></div>
+                            <div class="ability-text"><strong>After you research a technology:</strong><br><br>You may
+                            exhaust this card to place a
+                            number of commodities on this card equal to the number of prerequisites on that technology.
+                            When you pass, you may remove 2 commodities from this card to research 1 technology.</div>
+                        </div>
+                    </div>
+                </div>
+                <br>
+                <br />
+                <div class="card-title">Promissory Note</div>
+                <div class="promissory-card">
+                    <div class="timing-tag">Timing — When you research a technology</div>
+                    <div class="promissory-note-name">Extraction Science</div>
+                    <div class="ability-text">
+                        You may return this card to the Mi-Go player to treat 1 of your technology specialties as any
+                        color.
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-grid">
+            <div class="card">
+                <div class="card-title">Unique Units</div>
+                <div class="unit-block">
+                    <div class="unit-name">The Whisper</div>
+                    <div class="unit-type">Flagship</div>
+                    <div class="unit-stats">
+                        <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                class="unit-stat-val">8</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                class="unit-stat-val">8×2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Move</span><span
+                                class="unit-stat-val">2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Capacity</span><span
+                                class="unit-stat-val">3</span></div>
+                    </div>
+                    <div class="unit-abilities">
+                        <span class="unit-ability-tag">Sustain Damage</span>
+                    </div>
+                    <div class="unit-text" style="margin-top: 8px;"><strong>At the start of a combat in this unit’s
+                            system:</strong><br><br>Choose 1 non-unit upgrade
+                        technology in your opponent’s play area. That technology is treated as blank during this combat.
+                    </div>
+                </div>
+                <div class="unit-block mech-unit">
+                    <div class="unit-name">Nevermen</div>
+                    <div class="unit-type">Mech</div>
+                    <div class="unit-stats">
+                        <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                class="unit-stat-val">2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                class="unit-stat-val">6</span></div>
+                    </div>
+                    <div class="unit-abilities">
+                        <span class="unit-ability-tag">Sustain Damage</span>
+                    </div>
+                    <div class="unit-text" style="margin-top: 8px;"><strong>If you have 2 or more of this unit on a
+                            planet:</strong><br><br>That planet is counted as
+                        having a technology specialty of any color. If that planet already has a technology specialty,
+                        it gains another.</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-title">Technologies</div>
+                <div class="tech-block tech-blue">
+                    <div class="tech-name">Lagh-Metal Attractors</div>
+                    <div class="tech-prereq">Prerequisites: [<img class="tech-prereq-icon tech-prereq-blue" src="images/blue-tech.png" alt="blue prerequisite"><img class="tech-prereq-icon tech-prereq-blue" src="images/blue-tech.png" alt="blue prerequisite"><img class="tech-prereq-icon tech-prereq-blue" src="images/blue-tech.png" alt="blue prerequisite">]</div>
+                    <div class="tech-text"><strong>After you activate a system that contains a planet that has a
+                            technology
+                            specialty:</strong><br><br>You may exhaust this card to apply +1 to the move value of each
+                        of your ships during
+                        this tactical action.</div>
+                </div>
+                <div class="tech-block tech-green">
+                    <div class="tech-name">Synaptic Feedback Loop</div>
+                    <div class="tech-prereq">Prerequisites: [<img class="tech-prereq-icon tech-prereq-green" src="images/green-tech.png" alt="green prerequisite">]</div>
+                    <div class="tech-text"><strong>After you exhaust a planet that has a technology
+                            specialty:</strong><br><br>You may exhaust
+                        this card to ready that planet.</div>
+                </div>
+            </div>
+        </div>
+        <div class="section-grid three-col">
+            <div class="card agent-card">
+                <img src="leaders/MigoAgent.png">
+                <div class="card-title">Agent — N’ghaath</div>
+                <div class="ability-name">The Anatomist</div>
+                <div class="ability-text"><strong><em>ACTION:</em></strong><br><br>Exhaust this card and choose 1 other
+                    player. That player may exhaust a
+                    planet that has a technology specialty to research 1 technology of that color. If they do, gain 1
+                    command token or 2 trade goods.</div>
+                <div class="ability-flavor">“Khal na’th. Vorr na’th. Yth na’th.”</div>
+            </div>
+            <div class="card commander-card">
+                <img src="leaders/MigoCommander.png">
+                <div class="card-title">Commander — Khal’Yth</div>
+                <div class="ability-name">The Preserver</div>
+                <div class="ability-text"><em>Unlock: Control 3 planets that have technology
+                        specialties.</em><br><br>Planets you control that have technology specialties have their
+                    resource and influence values increased by 1.</div>
+                <div class="ability-flavor">“Keth y’gol. Keth n’gha. Keth vorr.”</div>
+            </div>
+            <div class="card hero-card">
+                <img src="leaders/MigoHero.png">
+                <div class="card-title">Hero — Y’goloth</div>
+                <div class="ability-name">The Ascendant Mind · Xenobiological Feedback — Perfect Loop</div>
+                <div class="ability-text"><strong><em>ACTION:</em></strong><br><br>Ready up to 4 technologies or planets
+                    that have a technology
+                    specialty.
+                    Then, purge this card.</div>
+                <div class="ability-flavor">“Y’gol na khal. Y’gol na keth. Y’gol na thuun.” </div>
+            </div>
+        </div>
+
+        <div class="section-grid full">
+            <div class="breakthrough-card">
+                <div class="card-title">Breakthrough</div>
+                <div class="breakthrough-name">Ythic Symbiosis</div>
+                <span class="synergy-tag">Synergy — <span class="synergy-icons"><img class="synergy-pair-icon" src="images/SynergyGreenLeft.png" alt="green synergy"><img class="synergy-pair-icon" src="images/SynergyRedRight.png" alt="red synergy"></span></span>
+                <div class="ability-text">
+                    Planets you control that have technology specialties cannot be exhausted by other
+                    players.<br><br>When
+                    another player commits units onto one of those planets, you may exhaust 1 technology to force those
+                    units into coexistence instead.
+                </div>
+            </div>
+        </div>
+
+        <div class="section-grid">
+            <div class="card faction-components-card">
+                <div class="card-title">Faction-Specific Components</div>
+                <div class="ability-block"><strong>Kinetic Morphology</strong><br>
+                    <div class="ability-text"><strong>After you activate a system:</strong><br><br>You may exhaust this
+                        card to apply +1 to the
+                        MOVE value of 1 of your ships during this tactical action.</div>
+                </div>
+                <div class="ability-block"><strong>Synaptic Grafting</strong><br>
+                    <div class="ability-text"><strong>After you exhaust a planet that has a technology
+                            specialty:</strong><br><br>You may
+                        exhaust this card to draw 1 action card.</div>
+                </div>
+                <div class="ability-block"><strong>Tachyonic Reversion</strong><br>
+                    <div class="ability-text"><strong>After you roll 1 or more dice during a round of
+                            combat:</strong><br><br>You may exhaust
+                        this card to reroll up to 2 of those dice.</div>
+                </div>
+                <div class="ability-block"><strong>Biomechanical Splicing</strong><br>
+                    <div class="ability-text"><strong>When 1 or more of your units use PRODUCTION:</strong><br><br>You
+                        may exhaust this card to
+                        apply +1 to the total PRODUCTION value of your units and reduce the combined cost of the
+                        produced units by 1.</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-title">Starting Fleet</div>
+                <div class="starting-grid">
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        2 Carriers
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        1 Destroyer
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        2 Fighters
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        4 Infantry
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        1 Space Dock
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card monument-card">
+            <div class="card-title">Monument</div>
+            <div class="monument-subtitle">To be used with the Monuments+ expansion</div>
+            <img class="monument-image" src="monuments/migo monument.png" alt="Mi-Go Yth monument">
+        </div>
+
+        <div class="card">
+            <div class="card-title">Lore</div>
+            <div class="lore-text">
+                Yuggoth was a dead world when the Mi-Go found it, or so the old survey records claim. Frozen, airless,
+                and circling a dim star far from any trade lane, it held nothing worth a flag. The Yth saw something
+                else: a crust threaded with rare metals, and a silence in which a patient mind could think. They sank
+                their first shafts before the Lazax had finished cataloguing the Core, and by the time Mecatol Rex began
+                sending envoys outward, the Yth had been listening to the galaxy for longer than anyone cared to
+                calculate.
+                <br><br>For millennia, the Yth were a rumor rather than a power. Their mining outposts appeared on the
+                fringes
+                of Lazax charts as small, tidy anomalies: stations that paid their tithes on time and answered no
+                questions. Frontier governors who visited returned with an oddly complete knowledge of their own
+                provinces’ histories, and an oddly small appetite for explaining how they had come by it. The Lazax, who
+                prized order above curiosity, let the matter rest. It was, in hindsight, a costly kindness.
+                To outsiders, they are difficult to look upon. Winged, segmented, and pale as bruised fungus, the Mi-Go
+                move with a stiff, insectile grace and speak in a layered droning that other species hear as a hum
+                behind their own thoughts. They are neither insect nor plant nor anything the old taxonomies
+                anticipated. The Lazax scholars who attempted to classify them filed their reports under “unresolved”
+                and did not return to the subject.
+                <br><br>The Yth have never understood death as an ending. A mind, in their view, is a rare and costly
+                thing, and
+                to let one dissolve is a kind of vandalism. Their surgeons are famed and feared across the spinward
+                systems, able to lift a living brain from its body and keep it thinking, unharmed, for centuries. The
+                Mi-Go consider this a courtesy. Whether the preserved agree is not recorded.
+                Before they speak to another people, the Yth study it. They learn its languages, its etiquette, its
+                grievances, the particular shape of its pride. Their emissaries arrive fluent and unremarkable, wearing
+                the manners of the host so well that it takes a long conversation to notice what is wrong. They agree
+                too quickly. They have already decided what you know.
+                <br><br>There is no throne on Yuggoth, no council, no recognized ruler. Authority flows toward whichever
+                mind
+                remembers the most, and because memory can be kept, the oldest voices have never stopped speaking. This
+                lends Yth policy a terrible consistency. A decision made ten thousand years ago may still be defended by
+                the one who made it, and no one has ever seen a Mi-Go admit that it was wrong.
+                <br><br>The great powers have never agreed on how to regard them. Merchants find them reliable and
+                strange.
+                Scholars find them generous with answers and stingy with questions. Warlike peoples find them
+                contemptible until the first border dispute, and then terrifying. The Yth almost never fight to win.
+                They fight to be left with what they came for, and they are remarkably precise in defining what that is.
+                When the Lazax fell, the galaxy saw catastrophe. The Yth saw an empire’s worth of libraries,
+                laboratories, and gifted minds suddenly unguarded. While the other factions measured the Imperial Throne
+                in armies and votes, the Mi-Go measured it in archives. They have joined the contest for Mecatol Rex,
+                though not for the crown. What they want is what the Throne has always held beneath its ceremony: the
+                unbroken record of everything the galaxy has ever learned.
+                <br><br>Yth culture is spare. They build nothing for beauty and keep nothing for sentiment, yet
+                travelers to
+                Yuggoth describe vast, silent galleries where the sealed vessels of past generations are arranged by
+                subject rather than by name. One scholar of the Yth remarked that they have never been cruel, only
+                thorough. The distinction is not always a comfort.
+                <br><br>Rivals who have studied the Yth speak of a quiet that follows them, the sense of a conversation
+                continuing somewhere just out of earshot. Those who have visited Yuggoth say little about it, and when
+                pressed, describe only the cold, and the hum, and the unsettling courtesy of being known before they
+                arrived.
+                <br><br>The Yth hold that nothing is ever truly lost, only mislaid. They have come to find it.
+            </div>
+        </div>
+        <section class="card faq-card">
+            <div class="card-title">FAQ</div>
+            <div class="ability-text">No faction-specific FAQ entries have been added yet.</div>
+        </section>
+    </div></main>
+        <footer>
+        <p>
+            ✦ Deep Reaches - A fan expansion for Twilight Imperium 4th Edition ✦
+        </p>
+        <p style="margin-top: 8px; font-size: 0.55rem">
+            This is a fan-made expansion. Twilight Imperium is a product of
+            Fantasy Flight Games.
+        </p>
+    </footer>
+    </div>
+    <script src="site.js"></script>
+</body>
+</html>

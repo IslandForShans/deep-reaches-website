@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Reaches — The Kha'Zyrr Net-Runners</title>
+    <base href="../">
+    <link rel="icon" type="image/x-icon" href="images/faction-pack-icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="starfield"></div>
+    <div class="nebula"></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <nav class="site-menu" id="site-menu" aria-label="Site sections">
+        <a class="active" href="index.html">Factions</a>
+        <a class="" href="relics.html">Relics</a>
+        <a class="" href="explores.html">Explores</a>
+    </nav>
+    <div class="site-wrapper">
+        <header>
+            <p class="header-ornament">✦ Fan Expansion ✦</p>
+            <h1>Deep Reaches</h1>
+            <p class="subtitle">
+                A fan expansion for Twilight Imperium 4th Edition
+            </p>
+            <div class="header-divider">
+                <div class="diamond"></div>
+            </div>
+        </header>
+        <nav class="faction-nav">
+        <a class="faction-tab" href="factions/architects-of-ta.html">The Architects of Ta</a>
+        <a class="faction-tab" href="factions/ashen-legion.html">The Ashen Legion</a>
+        <a class="faction-tab" href="factions/ossyra.html">The Choir of Ossyra</a>
+        <a class="faction-tab" href="factions/crystellum.html">The Crystellum</a>
+        <a class="faction-tab" href="factions/deep.html">The Deep</a>
+        <a class="faction-tab" href="factions/dreaming-throne.html">The Dreaming Throne</a>
+        <a class="faction-tab" href="factions/iron-tide.html">The Iron Tide</a>
+        <a class="faction-tab" href="factions/jnahfa-bloom.html">The J'nahfa Bloom</a>
+        <a class="faction-tab" href="factions/netrunners.html">The Kha'Zyrr Net-Runners</a>
+        <a class="faction-tab" href="factions/migo.html">Mi-Go Yth</a>
+        <a class="faction-tab" href="factions/natau.html">The Natau Priesthood</a>
+        <a class="faction-tab" href="factions/valhavn.html">The Valhavn Star-Reavers</a>
+    </nav><main class="faction-display"><div class="faction-panel active" id="panel-netrunners">
+                <div class="faction-hero" style="--faction-color: rgba(62, 35, 94, 0.14)">
+                    <div class="faction-hero-inner">
+                        <img src="images/netrunners-icon.png" width="150px">
+                        <h2 class="faction-name">The Kha'Zyrr Net-Runners</h2>
+                        <p class="faction-quote">
+                            "Initiate...Protocol Name...Surefire. 'I'm in.' — Emin Za-n"
+                        </p>
+                        <div class="faction-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">Commodities</span><span class="stat-value">3</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Home System</span><span class="stat-value">Kha</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Starting Tech</span><span class="stat-value"><span
+                                        class="tech-badge">Choose 1 non-faction technology owned by 1 other
+                                        player.</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <!-- ABILITIES -->
+                    <div class="card">
+                        <div class="card-title">Faction Abilities</div>
+                        <div class="ability-block">
+                            <div class="ability-name">Neural Instruments</div>
+                            <div class="ability-text">
+                                <strong>When another player gains a technology, or exhausts a technology for its
+                                    effect:</strong><br><br>Place 1
+                                of their control tokens on your faction sheet. You cannot have more than 1 of each other
+                                player's control token on your faction sheet at a time.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Proxy Network</div>
+                            <div class="ability-text">
+                                <strong>When you would research a non-faction technology:</strong><br><br>You must
+                                instead return 1 player's
+                                control token from your faction sheet to gain 1 of that player's non-faction
+                                technologies.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- HOME SYSTEM -->
+                    <div class="card">
+                        <div class="card-title">Home System</div>
+                        <div class="home-system">
+                            <div class="planet-block">
+                                <img src="planets/kha.png" style="width: 150px; height: 150px;">
+                                <div class="planet-name">Kha</div>
+                                <div class="planet-values">
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-resource-label">Resources</span><span
+                                            class="planet-val-num">4</span>
+                                    </div>
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-influence-label">Influence</span><span
+                                            class="planet-val-num">4</span>
+                                    </div>
+                                </div>
+                                <p class="planet-flavor">
+                                    "A harsh ocean world battered by hurricanes and tropical
+                                    storms. One giant city surrounded by towering walls sits on
+                                    its equator, a beacon of neon in a dark abyss."
+                                </p>
+                            </div>
+                        </div>
+                        <br />
+                        <div class="card-title">Promissory Note</div>
+                        <div class="promissory-card">
+                            <span class="timing-tag">Timing — When you research a non-unit upgrade, non-faction
+                                technology</span>
+                            <div class="promissory-note-name">Shared Network Access</div>
+                            <div class="ability-text">
+                                You may place this card face up in your play area to ignore 1 prerequisite on that
+                                technology. At the start of the status phase, return this card to the Net-Runners
+                                player.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <!-- UNITS -->
+                    <div class="card">
+                        <div class="card-title">Unique Units</div>
+                        <div class="unit-block">
+                            <div class="unit-name">Mi-Dum</div>
+                            <div class="unit-type">Flagship</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">8</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">7</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Move</span><span class="unit-stat-val">1</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Capacity</span><span class="unit-stat-val">4</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Sustain Damage</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                <strong>When this unit makes a combat roll:</strong><br><br>It rolls 1 additional die
+                                for each red technology
+                                your opponent owns.
+                            </div>
+                        </div>
+                        <div class="unit-block">
+                            <div class="unit-name">Legion</div>
+                            <div class="unit-type">Mech</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                        class="unit-stat-val">2</span></div>
+                                <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                        class="unit-stat-val">6</span></div>
+                            </div>
+                            <div class="unit-abilities"><span class="unit-ability-tag">Sustain Damage</span></div>
+                            <div class="unit-text" style="margin-top: 8px"><strong><em>DEPLOY:</em></strong><br><br>When
+                                you gain a technology, you may
+                                place a mech from your reinforcements on a planet you control.</div>
+                        </div>
+                    </div>
+
+                    <!-- TECHNOLOGY -->
+                    <div class="card">
+                        <div class="card-title">Technologies</div>
+                        <div class="tech-block tech-yellow">
+                            <div class="tech-name">Data Mining</div>
+                            <div class="tech-prereq">
+                                Prerequisites: [<img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite"><img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite">]
+                            </div>
+                            <div class="tech-text">
+                                <strong>When you gain a technology:</strong><br><br>For each other player that also owns
+                                that technology, gain 1
+                                trade good.
+                            </div>
+                        </div>
+                        <div class="tech-block tech-red">
+                            <div class="tech-name">Mimetic Override</div>
+                            <div class="tech-prereq">
+                                Prerequisites: [<img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite"><img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite">]
+                            </div>
+                            <div class="tech-text">
+                                <strong>At the start of a round of combat:</strong><br><br>You may exhaust this card and
+                                choose 1 technology
+                                owned by both you and your opponent. During this round of combat, apply +1 to the result
+                                of a number of dice up to the number of prerequisites on that technology.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid three-col">
+                    <!-- AGENT -->
+                    <div class="card agent-card">
+                        <img src="leaders/NetrunnerAgent.png">
+                        <div class="card-title">Agent — Zor No-ahn</div>
+                        <div class="ability-name" style="margin-bottom: 8px">
+                            Systems Specialist
+                        </div>
+                        <div class="ability-text">
+                            <strong>When any player gains a technology:</strong>
+                            <br><br>
+                            You may exhaust this card to allow that player to return that technology to their technology
+                            deck and gain 1 technology of a different color with the same number of prerequisites.
+                        </div>
+                        <div class="ability-flavor">
+                            "Initiate Protocol: Bait and Switch."
+                        </div>
+                    </div>
+                    <!-- COMMANDER -->
+                    <div class="card commander-card">
+                        <img src="leaders/NetrunnerCommander.png">
+                        <div class="card-title">Commander — Tek Mir-un</div>
+                        <div class="ability-name" style="margin-bottom: 8px">
+                            Tech Junkie
+                        </div>
+                        <div class="ability-text">
+                            <em>
+                                Unlock: Own 1 technology in each color owned by at least 1 other player.
+                            </em>
+                            <br><br><strong>When you perform the secondary ability of the “Technology” strategy
+                                card:</strong>
+                            <br><br>You do not spend a command token.
+                        </div>
+                        <div class="ability-flavor">
+                            “Tek rummage through the bins, carefully inspecting each item. It may be used, but free tech
+                            is free tech.”
+                        </div>
+                    </div>
+                    <!-- HERO -->
+                    <div class="card hero-card">
+                        <img src="leaders/NetrunnerHero.png">
+                        <div class="card-title">Hero — Ky Lir-et</div>
+                        <div class="ability-name" style="margin-bottom: 8px; text-align: center;">
+                            The Technocrat <br />· <br />Power Surge - Network Overload
+                        </div>
+                        <div class="ability-text">
+                            <strong><em>ACTION:</em></strong>
+                            <br><br>Remove up to 3 player’s control tokens from your faction sheet to either gain 1
+                            of that player’s non-faction technologies, or force that player to return 1 technology of
+                            your choice to their technology deck.
+                        </div>
+                        <div class="ability-flavor">“A total blackout suddenly hit the city. When the lights came back
+                            on, everyone found part of their neural tech completely erased from their memory banks.”
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid full">
+                    <div class="breakthrough-card">
+                        <div class="card-title">Breakthrough</div>
+                        <div class="breakthrough-name">Emotet</div>
+                        <span class="synergy-tag">Synergy — <img class="synergy-none-icon" src="images/SynergyNone.png" alt="No synergy"></span>
+                        <div class="ability-text">
+                            <strong><em>ACTION:</em></strong>
+                            <br /><br />Exhaust this card to allow another player to spend 2 trade goods to research 1
+                            non-faction technology. If they do, you may return that player’s control token from your
+                            faction sheet to gain that technology and place 1 infantry into coexistence on a non-home
+                            planet they control.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card faction-components-card">
+                        <div class="card-title">Faction-Specific Components</div>
+                        <div class="ability-text">No additional faction-specific components.</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Starting Fleet</div>
+                        <div class="starting-grid">
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                2 Carriers
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Destroyer
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                2 Fighters
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                5 Infantry
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 PDS
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Space Dock
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card monument-card">
+                    <div class="card-title">Monument</div>
+                    <div class="monument-subtitle">To be used with the Monuments+ expansion</div>
+                    <img class="monument-image" src="monuments/netrunners monument.png" alt="Kha'Zyrr Net-Runners monument">
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Lore</div>
+                    <div class="lore-text">
+                        Kha is a world of storms. Cyclones circle its equator without
+                        pause, hammering oceans into waves that would overwhelm any city
+                        unprepared to receive them. One city endures, rising from the
+                        surf like steel cliffs, its foundations sunk deep into bedrock
+                        that has not shifted in ten thousand years. Neon light cuts
+                        through rain and darkness, tracing streets that pulse with unseen
+                        activity, each corridor a vein carrying something that is not
+                        quite electricity and not quite intention. Above, Zyrr hangs
+                        close, its gravity locked in constant embrace. Tides and storms
+                        are amplified, yet stabilized, creating a lattice of energy,
+                        flow, and signal that spans both worlds. The relationship between
+                        the two is not merely astronomical. It is structural. Only those
+                        attuned can perceive it, and perception, on Kha, is
+                        everything.<br /><br />Those who perceive it became the
+                        Net-Runners. They emerged not by conquest, persuasion, or
+                        ceremony, but by understanding patterns hidden within the systems
+                        of their worlds. Power grids, relays, and stabilizers whisper in
+                        ways most cannot hear. The languages they speak are not taught in
+                        institutions or passed down through lineages. They are
+                        discovered, usually alone, usually in the hours between sleep and
+                        waking when the mind is too tired to ignore what it has been
+                        trained to dismiss. Those who listen learn to inhabit the spaces
+                        between signals. They move unseen, shaping outcomes without
+                        force, guiding events through subtle nudges that compound over
+                        time into pressures no single source could explain. Where others
+                        see noise, they see instruction. Where others see malfunction,
+                        they see opportunity.<br /><br />The Net-Runners have no singular
+                        authority. Leadership is emergent, formed by those most sensitive
+                        to the flows of information and energy at any given moment,
+                        shifting as circumstances shift and dissolving when the moment has
+                        passed. Names are temporary. Identity is functional, adopted for
+                        the duration of a task and set aside when that task concludes.
+                        Decisions arise from observation and pattern rather than
+                        ambition, formed through a kind of distributed deliberation that
+                        has no chamber, no vote, and no record. Intervention occurs only
+                        where inefficiency or weakness reveals itself, where a gap has
+                        opened in a system that the system itself cannot close. When
+                        order persists, they remain hidden, silent, nearly undetectable,
+                        content to watch the machinery of the galaxy turn without their
+                        touch.<br /><br />To outsiders, their influence is inexplicable.
+                        Fleets hesitate at coordinates no known intelligence has
+                        compromised. Cities stumble without visible cause, their supply
+                        chains disrupted and their communications fractured by faults
+                        that repair crews cannot locate. Plans fail at the moment of
+                        execution. Policy collapses before opposition has organized. No
+                        visible hand directs these events, yet the results are precise
+                        and inevitable, unfolding with a consistency that rules out
+                        coincidence and defies investigation. Those who attempt to
+                        confront them discover that the problem has shifted, moved beyond
+                        reach, corrected before it can be countered. Every approach is
+                        anticipated. Every escalation is already priced into an outcome
+                        the Net-Runners settled on long before their adversary understood
+                        the game had started. They are not hostile in the traditional
+                        sense. Hostility implies a struggle between equals. The
+                        Net-Runners do not struggle. They are inevitable.<br /><br />
+                        Everything can be observed. Everything can be influenced.
+                        Everything can be rewritten.
+                    </div>
+                </div>
+                <section class="card faq-card">
+                    <div class="card-title">FAQ</div>
+                    <div class="ability-block">
+                        <div class="ability-name">Do you place control tokens on your faction sheet when other players gain starting tech? (DWS, Keleres, etc.)</div>
+                        <div class="ability-text">No, neural instruments does not trigger during setup.</div>
+                    </div>
+                </section>
+            </div></main>
+        <footer>
+        <p>
+            ✦ Deep Reaches - A fan expansion for Twilight Imperium 4th Edition ✦
+        </p>
+        <p style="margin-top: 8px; font-size: 0.55rem">
+            This is a fan-made expansion. Twilight Imperium is a product of
+            Fantasy Flight Games.
+        </p>
+    </footer>
+    </div>
+    <script src="site.js"></script>
+</body>
+</html>

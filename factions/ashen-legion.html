@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Reaches — The Ashen Legion</title>
+    <base href="../">
+    <link rel="icon" type="image/x-icon" href="images/faction-pack-icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="starfield"></div>
+    <div class="nebula"></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <nav class="site-menu" id="site-menu" aria-label="Site sections">
+        <a class="active" href="index.html">Factions</a>
+        <a class="" href="relics.html">Relics</a>
+        <a class="" href="explores.html">Explores</a>
+    </nav>
+    <div class="site-wrapper">
+        <header>
+            <p class="header-ornament">✦ Fan Expansion ✦</p>
+            <h1>Deep Reaches</h1>
+            <p class="subtitle">
+                A fan expansion for Twilight Imperium 4th Edition
+            </p>
+            <div class="header-divider">
+                <div class="diamond"></div>
+            </div>
+        </header>
+        <nav class="faction-nav">
+        <a class="faction-tab" href="factions/architects-of-ta.html">The Architects of Ta</a>
+        <a class="faction-tab" href="factions/ashen-legion.html">The Ashen Legion</a>
+        <a class="faction-tab" href="factions/ossyra.html">The Choir of Ossyra</a>
+        <a class="faction-tab" href="factions/crystellum.html">The Crystellum</a>
+        <a class="faction-tab" href="factions/deep.html">The Deep</a>
+        <a class="faction-tab" href="factions/dreaming-throne.html">The Dreaming Throne</a>
+        <a class="faction-tab" href="factions/iron-tide.html">The Iron Tide</a>
+        <a class="faction-tab" href="factions/jnahfa-bloom.html">The J'nahfa Bloom</a>
+        <a class="faction-tab" href="factions/netrunners.html">The Kha'Zyrr Net-Runners</a>
+        <a class="faction-tab" href="factions/migo.html">Mi-Go Yth</a>
+        <a class="faction-tab" href="factions/natau.html">The Natau Priesthood</a>
+        <a class="faction-tab" href="factions/valhavn.html">The Valhavn Star-Reavers</a>
+    </nav><main class="faction-display"><div class="faction-panel active" id="panel-ashen">
+                <div class="faction-hero" style="--faction-color: rgba(178, 66, 22, 0.12)">
+                    <div class="faction-hero-inner">
+                        <img src="images/ashen-icon.png" width="375px">
+                        <h2 class="faction-name">The Ashen Legion</h2>
+                        <p class="faction-quote">
+                            "From ruin, perfection. From death, life. From ash, strength. —
+                            Pyrren, King of Ash"
+                        </p>
+                        <div class="faction-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">Commodities</span><span class="stat-value">2</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Home System</span><span class="stat-value">Pyra</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Starting Tech</span><span class="stat-value"><span
+                                        class="tech-badge tech-red">Plasma Scoring</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card-title">Faction Abilities</div>
+                        <div class="ability-block">
+                            <div class="ability-name">Phoenix Rising</div>
+                            <div class="ability-text">
+                                <strong>During setup:</strong><br><br>Place 12 infantry from the supply on your faction
+                                sheet. These units are
+                                captured. When your infantry are removed or destroyed, capture them. Game effects cannot
+                                prevent you from using this ability.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Forged in Fire</div>
+                            <div class="ability-text">
+                                <strong>When you would place infantry from your reinforcements on the game
+                                    board:</strong><br><br>you must
+                                produce those units instead. For each infantry you produce, return 1 captured infantry
+                                instead of spending resources.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">Home System</div>
+                        <div class="home-system">
+                            <div class="planet-block">
+                                <img src="planets/pyra.png" style="width: 150px; height: 150px;">
+                                <div class="planet-name">Pyra</div>
+                                <div class="planet-values">
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-resource-label">Res</span><span class="planet-val-num">4</span>
+                                    </div>
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-influence-label">Inf</span><span class="planet-val-num">1</span>
+                                    </div>
+                                </div>
+                                <p class="planet-flavor">
+                                    "Covered in ash from long dead volcanoes, this planet is the
+                                    Legion's birthplace and its home."
+                                </p>
+                            </div>
+                        </div>
+                        <br />
+                        <div class="card-title">Promissory Note</div>
+                        <div class="promissory-card">
+                            <span class="timing-tag">Timing — During a combat against a player other than the
+                                Ashen Legion player</span>
+                            <div class="promissory-note-name">From the Ashes</div>
+                            <div class="ability-text">
+                                When 1 of your units would be destroyed during ground combat, it is not destroyed
+                                instead.
+                                Then, return this card to the Ashen Legion player. The Ashen Legion player then captures
+                                1 infantry from the supply.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card-title">Unique Units</div>
+                        <div class="unit-block">
+                            <div class="unit-name">The Pyre</div>
+                            <div class="unit-type">Flagship</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">8</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">5×2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Move</span><span class="unit-stat-val">1</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Capacity</span><span class="unit-stat-val">3</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Sustain Damage</span><span
+                                    class="unit-ability-tag">Bombardment 5×3</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                <strong>During your tactical actions:</strong><br><br>for each infantry destroyed by this
+                                unit's BOMBARDMENT
+                                ability, place 1 infantry on that planet.
+                            </div>
+                        </div>
+                        <div class="unit-block">
+                            <div class="unit-name">Cinderborn I</div>
+                            <div class="unit-type">Infantry</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">1×2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">7</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="unit-block">
+                            <div class="unit-name">Ashfall Engine I</div>
+                            <div class="unit-type">Dreadnought</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">4</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">5</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Move</span><span class="unit-stat-val">1</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Capacity</span><span class="unit-stat-val">2</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Sustain Damage</span>
+                                <span class="unit-ability-tag">Bombardment 5</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                <strong>During combat, when this unit is destroyed:</strong><br><br>You may use its
+                                BOMBARDMENT ability against a planet
+                                in its system.
+                            </div>
+                        </div>
+
+                        <div class="unit-block mech-unit">
+                            <div class="unit-name">Balefire Sentinel</div>
+                            <div class="unit-type">Mech</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">6</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Sustain Damage</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                <strong>When this unit is destroyed:</strong><br><br>Place it on this card. At the start
+                                of your next turn, place each unit that is on this card on
+                                planets you control in your home system.
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">Technologies</div>
+                        <div class="tech-block">
+                            <div class="tech-name">Cinderborn II</div>
+                            <div class="tech-prereq">
+                                Prerequisites: [<img class="tech-prereq-icon tech-prereq-green" src="images/green-tech.png" alt="green prerequisite"><img class="tech-prereq-icon tech-prereq-green" src="images/green-tech.png" alt="green prerequisite">]
+                            </div>
+                            <div class="unit-type">Infantry</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">1×2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">6</span>
+                                </div>
+                            </div>
+                            <div class="tech-text">
+                                <strong><em>DEPLOY:</em></strong><br><br>At the start of a round of ground combat on a
+                                planet you control, you may place
+                                1 infantry on that planet.
+                            </div>
+                        </div>
+                        <div class="tech-block">
+                            <div class="tech-name">Ashfall Engine II</div>
+                            <div class="tech-prereq">
+                                Prerequisites: [<img class="tech-prereq-icon tech-prereq-blue" src="images/blue-tech.png" alt="blue prerequisite"><img class="tech-prereq-icon tech-prereq-blue" src="images/blue-tech.png" alt="blue prerequisite"><img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite">]
+                            </div>
+                            <div class="unit-type">Dreadnought</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">4</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">4</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Move</span><span class="unit-stat-val">2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Capacity</span><span class="unit-stat-val">2</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Sustain Damage</span>
+                                <span class="unit-ability-tag">Bombardment 4</span>
+                            </div>
+                            <div class="tech-text">
+                                This unit cannot be destroyed by "Direct Hit" action cards.
+                                <br><br><strong>During combat, when this unit is destroyed or uses its
+                                    SUSTAIN DAMAGE ability:</strong><br><br>You may use its
+                                BOMBARDMENT ability against a planet
+                                in its system.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid three-col">
+                    <div class="card agent-card">
+                        <img src="leaders/AshenAgent.png">
+                        <div class="card-title">Agent — Orrun</div>
+                        <div class="ability-name" style="margin-bottom: 8px">
+                            Ash-Tender
+                        </div>
+                        <div class="ability-text">
+                            <strong>After a player's ship is destroyed during combat:</strong>
+                            <br><br>You may exhaust this card to allow that player to place 1 unit of that type from
+                            their reinforcements in a different system that contains at least 1 of their ships.
+                        </div>
+                        <div class="ability-flavor">
+                            "Give me the broken, and I will return the burning."
+                        </div>
+                    </div>
+                    <div class="card commander-card">
+                        <img src="leaders/AshenCommander.png">
+                        <div class="card-title">Commander — Karos</div>
+                        <div class="ability-name" style="margin-bottom: 8px">
+                            Ember-Guide
+                        </div>
+                        <div class="ability-text">
+                            <em>Produce at least 2 hits during a BOMBARDMENT roll.</em><br><br><strong>When you roll for
+                                a
+                                unit's BOMBARDMENT ability:</strong>
+                            <br><br>
+                            For each hit produced, before applying modifiers, you may gain 1 commodity, or convert
+                            1 commodity to a trade good.
+                        </div>
+                        <div class="ability-flavor">
+                            "Only by losing what you are can you become what you must be."
+                        </div>
+                    </div>
+                    <div class="card hero-card">
+                        <img src="leaders/AshenHero.png">
+                        <div class="card-title">Hero — Asera</div>
+                        <div class="ability-name" style="margin-bottom: 8px; text-align: center;">
+                            Flame-Warden <br />· <br />Ashfall Effigy — Hell From Above
+                        </div>
+                        <div class="ability-text">
+                            <strong><em>ACTION:</em></strong>
+                            <br><br>Choose 1 non-home system adjacent to 1 or more of your units with BOMBARDMENT. Each of your units on the game board may use its BOMBARDMENT against each planet in that system. Then, purge this card.
+                        </div>
+                        <div class="ability-flavor">"Death is only the first step."</div>
+                    </div>
+                </div>
+
+                <div class="section-grid full">
+                    <div class="breakthrough-card">
+                        <div class="card-title">Breakthrough</div>
+                        <div class="breakthrough-name">From Fire, Resolve</div>
+                        <span class="synergy-tag">Synergy — <span class="synergy-icons"><img class="synergy-pair-icon" src="images/SynergyRedLeft.png" alt="red synergy"><img class="synergy-pair-icon" src="images/SynergyBlueRight.png" alt="blue synergy"></span></span>
+                        <div class="ability-text">
+                            <strong><em>ACTION:</em></strong>
+                            <br><br>Roll 1 of your units BOMBARDMENT against a planet in an
+                            adjacent system. When you do, you may exhaust this card and cancel all of those hits to
+                            place infantry
+                            into coexistence on that planet up to the number of hits produced.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card faction-components-card">
+                        <div class="card-title">Faction-Specific Components</div>
+                        <div class="ability-text">No additional faction-specific components.</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Starting Fleet</div>
+                        <div class="starting-grid">
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Dreadnought
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Carrier
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                6 Infantry
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Space Dock
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card monument-card">
+                    <div class="card-title">Monument</div>
+                    <div class="monument-subtitle">To be used with the Monuments+ expansion</div>
+                    <img class="monument-image" src="monuments/ashen monument.png" alt="Ashen Legion monument">
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Lore</div>
+                    <div class="lore-text">
+                        The Ashen Legion was born at the end of the world. Pyra was once a
+                        thriving planet, its surface shaped by titanic volcanic ranges
+                        that fed a rich and volatile ecosystem. That age ended in fire. A
+                        chain of catastrophic eruptions choked the sky with ash, collapsed
+                        continents into molten seas, and erased entire civilizations in a
+                        single generation. What survived did so buried beneath ruin,
+                        tempered by heat, and hardened by loss.<br /><br />From this
+                        devastation emerged a people who rejected the notion that
+                        destruction was an ending. To them, fire was not annihilation, but
+                        transformation. Life that endured the ash storms and burning
+                        ground learned to rebuild itself from nothing. Death became a
+                        process, not a conclusion. Survival became a discipline.<br /><br />Ashen
+                        society was forged around this belief. Scarcity and loss were
+                        embraced as tools of refinement. Weakness was not shunned, but
+                        burned away. Those who endured catastrophe were elevated, their
+                        scars regarded as proof of worth rather than failure. To fall was
+                        expected. To rise again was demanded.<br /><br />As Pyra cooled
+                        and stabilized, its people turned outward. The galaxy they
+                        encountered was filled with empires clinging desperately to
+                        preservation, terrified of loss and obsessed with permanence. The
+                        Ashen Legion found such fear incomprehensible. Nothing of value,
+                        they believed, could be created without sacrifice. Progress
+                        required destruction, and destruction required resolve.<br /><br />Their
+                        fleets are constructed with this philosophy at their core.
+                        Vessels are built to burn bright and die violently if required,
+                        leaving behind lessons rather than wreckage. Infantry are trained
+                        to fight without regard for survival, trusting that even in death
+                        they serve a greater purpose. Every campaign is a trial by fire,
+                        meant to strip away inefficiency and leave behind only what is
+                        essential.<br /><br />To outsiders, the Ashen Legion appears
+                        reckless, even self-destructive. Worlds see their forces advance
+                        through firestorms, orbital bombardment, and catastrophic losses
+                        without hesitation. Yet what their enemies fail to understand is
+                        that the Legion does not measure strength by what survives a
+                        battle, but by what emerges afterward. Each conflict refines them
+                        further, burning away weakness and returning them stronger than
+                        before.<br /><br />Pyra itself stands as the ultimate symbol of
+                        their creed. Beneath layers of ash and blackened stone, life
+                        continues to flourish, reshaped but unbroken. Cities rise from
+                        volcanic plains, their foundations sunk deep into scorched earth
+                        as a reminder of what was lost and what was earned.<br /><br />In
+                        an age of collapsing empires and fading authority, the Ashen
+                        Legion does not fear the fire to come. They welcome it.<br /><br />From
+                        ruin, they believe, perfection is inevitable.
+                    </div>
+                </div>
+                <section class="card faq-card">
+                    <div class="card-title">FAQ</div>
+                    <div class="ability-block">
+                        <div class="ability-name">Forged in Fire....how?</div>
+                        <div class="ability-text">If you've played Pharad'n from Blue Reverie, you already know how this works. If not, it works like this:<br />You have a limited pool of infantry to pull from. You start with 12 captured, and 6 from your starting fleet. So you have 18 infantry total. You can never have any more than that on the board at once (I'll get to the pn later). When they die, they are captured again, for you to be able to produce them again. When you place infantry, you produce them instead on a 1:1 basis. Say you draw mercenary outfit. Instead of placing it like the card says, you would produce the infantry. When you produce infantry, you MUST remove one of your captured infantry and place it instead of spending resources. This means if you do not have any captured infantry then you cannot produce any infantry. The only way to get more captured infantry is to sell your PN, as it allows you to capture an infantry when it is used, thus increase your total infantry pool by 1.</div>
+                    </div>
+                </section>
+            </div></main>
+        <footer>
+        <p>
+            ✦ Deep Reaches - A fan expansion for Twilight Imperium 4th Edition ✦
+        </p>
+        <p style="margin-top: 8px; font-size: 0.55rem">
+            This is a fan-made expansion. Twilight Imperium is a product of
+            Fantasy Flight Games.
+        </p>
+    </footer>
+    </div>
+    <script src="site.js"></script>
+</body>
+</html>

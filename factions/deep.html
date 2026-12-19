@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Reaches — The Deep</title>
+    <base href="../">
+    <link rel="icon" type="image/x-icon" href="images/faction-pack-icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="starfield"></div>
+    <div class="nebula"></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <nav class="site-menu" id="site-menu" aria-label="Site sections">
+        <a class="active" href="index.html">Factions</a>
+        <a class="" href="relics.html">Relics</a>
+        <a class="" href="explores.html">Explores</a>
+    </nav>
+    <div class="site-wrapper">
+        <header>
+            <p class="header-ornament">✦ Fan Expansion ✦</p>
+            <h1>Deep Reaches</h1>
+            <p class="subtitle">
+                A fan expansion for Twilight Imperium 4th Edition
+            </p>
+            <div class="header-divider">
+                <div class="diamond"></div>
+            </div>
+        </header>
+        <nav class="faction-nav">
+        <a class="faction-tab" href="factions/architects-of-ta.html">The Architects of Ta</a>
+        <a class="faction-tab" href="factions/ashen-legion.html">The Ashen Legion</a>
+        <a class="faction-tab" href="factions/ossyra.html">The Choir of Ossyra</a>
+        <a class="faction-tab" href="factions/crystellum.html">The Crystellum</a>
+        <a class="faction-tab" href="factions/deep.html">The Deep</a>
+        <a class="faction-tab" href="factions/dreaming-throne.html">The Dreaming Throne</a>
+        <a class="faction-tab" href="factions/iron-tide.html">The Iron Tide</a>
+        <a class="faction-tab" href="factions/jnahfa-bloom.html">The J'nahfa Bloom</a>
+        <a class="faction-tab" href="factions/netrunners.html">The Kha'Zyrr Net-Runners</a>
+        <a class="faction-tab" href="factions/migo.html">Mi-Go Yth</a>
+        <a class="faction-tab" href="factions/natau.html">The Natau Priesthood</a>
+        <a class="faction-tab" href="factions/valhavn.html">The Valhavn Star-Reavers</a>
+    </nav><main class="faction-display"><div class="faction-panel active" id="panel-deep">
+        <div class="faction-hero" style="--faction-color: rgba(111, 50, 202, 0.13)">
+            <div class="faction-hero-inner">
+                <img src="images/deep-icon.png" width="150px">
+                <h2 class="faction-name">The Deep</h2>
+                <p class="faction-quote">“You call it empty space because you have never heard it breathe.” —
+                    Othuum</p>
+                <div class="faction-stats">
+                    <div class="stat-item"><span class="stat-label">Commodities</span><span class="stat-value">4</span>
+                    </div>
+                    <div class="stat-item"><span class="stat-label">Home System</span><span class="stat-value">Deep
+                            Space</span></div>
+                    <div class="stat-item"><span class="stat-label">Starting Tech</span><span class="stat-value"><span
+                                class="tech-badge tech-blue">Dark
+                                Energy Tap</span></span></div>
+                </div>
+            </div>
+        </div>
+        <div class="section-grid">
+            <div class="card">
+                <div class="card-title">Faction Abilities</div>
+                <div class="ability-block">
+                    <div class="ability-name">Origin Unknown</div>
+                    <div class="ability-text"><strong>When you create the game board:</strong><br><br>Place the Deep Space tile where your home system would normally be placed and place The Deep unit in that system; Deep Space is not a home system. During setup, gain and ready The Deep planet card and its unit card; you cannot lose these cards.</div>
+                </div>
+                <div class="ability-block">
+                    <div class="ability-name">Dark Matter Link</div>
+                    <div class="ability-text"><strong>After you explore a frontier token:</strong><br><br>You may place
+                        a frontier token in a
+                        different system that contains no planets, if able.</div>
+                </div>
+                <div class="ability-block">
+                    <div class="ability-name">Energy Siphon</div>
+                    <div class="ability-text"><strong>When you purge a non-fragment exploration card for its
+                            effect:</strong><br><br>Gain 1 command
+                        token.</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-title">Home System</div>
+                <div class="home-system">
+                    <div class="planet-block">
+                        <img src="planets/deep.png" width="150px" height="150px">
+                        <div class="planet-name">The Deep</div>
+                        <div class="planet-values">
+                            <div class="planet-val"><span class="planet-val-label planet-resource-label">Res</span><span
+                                    class="planet-val-num">3</span></div>
+                            <div class="planet-val"><span class="planet-val-label planet-influence-label">Inf</span><span
+                                    class="planet-val-num">1</span></div>
+                        </div>
+                        <div class="unit-stats" style="margin-top: 8px;">
+                            <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                    class="unit-stat-val">6</span></div>
+                            <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                    class="unit-stat-val">7</span></div>
+                            <div class="unit-stat"><span class="unit-stat-label">Move</span><span
+                                    class="unit-stat-val">1</span></div>
+                            <div class="unit-stat"><span class="unit-stat-label">Capacity</span><span
+                                    class="unit-stat-val">2</span></div>
+                        </div>
+                        <div class="unit-abilities">
+                            <span class="unit-ability-tag">Sustain Damage</span>
+                            <span class="unit-ability-tag">Production 5</span>
+                        </div>
+                        <div class="unit-text" style="margin-top: 8px;">This unit’s system is your home system; it
+                            cannot be captured, and you
+                            cannot
+                            score public objectives if it is not on the board.</div>
+                        <p class="planet-flavor">“I AM ETERNAL”</p>
+                    </div>
+                    <div class="planet-block">
+                        <img src="planets/deep-ascended.jpg" width="150px" height="150px">
+                        <div class="planet-name">The Deep, Ascended</div>
+                        <div class="planet-values">
+                            <div class="planet-val"><span class="planet-val-label planet-resource-label">Res</span><span
+                                    class="planet-val-num">5</span></div>
+                            <div class="planet-val"><span class="planet-val-label planet-influence-label">Inf</span><span
+                                    class="planet-val-num">3</span></div>
+                        </div>
+                        <div class="unit-stats" style="margin-top: 8px;">
+                            <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                    class="unit-stat-val">4</span></div>
+                            <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                    class="unit-stat-val">6</span></div>
+                            <div class="unit-stat"><span class="unit-stat-label">Move</span><span
+                                    class="unit-stat-val">2</span></div>
+                            <div class="unit-stat"><span class="unit-stat-label">Capacity</span><span
+                                    class="unit-stat-val">2</span></div>
+                        </div>
+                        <div class="unit-abilities">
+                            <span class="unit-ability-tag">Sustain Damage</span>
+                            <span class="unit-ability-tag">Production 7</span>
+                        </div>
+                        <div class="unit-text" style="margin-top: 8px;">This unit’s system is your home system; it
+                            cannot be captured, and you
+                            cannot
+                            score public objectives if it is not on the board.</div>
+                        <div class="planet-legendary-ability">
+                            <div class="planet-legendary-ability-name"><span class="legendary-ability-icon" aria-label="Legendary ability icon"></span><span>Drown</span></div>
+                            <div class="ability-text"><strong>After another player activates this unit's system:</strong><br><br>
+                                You may exhaust this card to remove your command token from this system.</div>
+                        </div>
+                        <p class="planet-flavor">“I AM UNENDING”</p>
+                    </div>
+                </div>
+                <br>
+                <div class="card-title">Promissory Note</div>
+                <div class="promissory-card">
+                    <div class="timing-tag">Timing - Action</div>
+                    <div class="promissory-note-name">Dark Matter</div>
+                    <div class="ability-text">Place this card face up in your play area and place a
+                        frontier token in your home system. At the start of the status phase, return this card to The
+                        Deep player.</div>
+                </div>
+            </div>
+        </div>
+        <div class="section-grid">
+            <div class="card">
+                <div class="card-title">Unique Units</div>
+                <div class="unit-block">
+                    <div class="unit-name">Arbiter</div>
+                    <div class="unit-type">Flagship</div>
+                    <div class="unit-text" style="margin-top: 8px;">This unit’s system is treated as having a frontier
+                        token if it does not already contain one.<br><br>During
+                        movement, you may treat this unit's system as adjacent to your home system.</div>
+                    <div class="unit-stats">
+                        <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                class="unit-stat-val">8</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                class="unit-stat-val">5x2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Move</span><span
+                                class="unit-stat-val">1</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Capacity</span><span
+                                class="unit-stat-val">4</span></div>
+                    </div>
+                    <div class="unit-abilities">
+                        <span class="unit-ability-tag">Sustain Damage</span>
+                    </div>
+                </div>
+                <div class="unit-block mech-unit">
+                    <div class="unit-name">Null</div>
+                    <div class="unit-type">Mech</div>
+                    <div class="unit-text" style="margin-top: 8px;"><strong><em>DEPLOY:</em></strong><br><br>After
+                        exploring a frontier token, you may spend 1 influence
+                        to place 1 mech on a planet you control.</div>
+                    <div class="unit-stats">
+                        <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                class="unit-stat-val">2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                class="unit-stat-val">6</span></div>
+                    </div>
+                    <div class="unit-abilities">
+                        <span class="unit-ability-tag">Sustain Damage</span>
+                    </div>
+                </div>
+                <div class="unit-block">
+                    <div class="unit-name">The Deep, Ascended</div>
+                    <div class="unit-type">The Deep Hero Upgrade</div>
+                    <div class="unit-text" style="margin-top: 8px;">The unit’s system is your home system. It cannot be
+                        captured and you cannot
+                        score public objectives if it is not on the game board. Abilities that refer to The Deep refer
+                        to this unit instead.</div>
+                    <div class="unit-stats">
+                        <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                class="unit-stat-val">4</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                class="unit-stat-val">6</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Move</span><span
+                                class="unit-stat-val">2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Capacity</span><span
+                                class="unit-stat-val">2</span></div>
+                    </div>
+                    <div class="unit-abilities">
+                        <span class="unit-ability-tag">Sustain Damage</span>
+                        <span class="unit-ability-tag">Production 7</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-title">Technologies</div>
+                <div class="tech-block tech-yellow">
+                    <div class="tech-name">Abyssal Genesis</div>
+                    <div class="tech-prereq">Prerequisites: [<img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite"><img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite">]</div>
+                    <div class="tech-text">Systems that contain no planets and your ships gain PRODUCTION 2 as if they
+                        were 1 of your units.<br><br><strong><em>ACTION:</em></strong><br><br>Exhaust this card to
+                        produce up to 2 units in a system containing
+                        your ships and no planets.</div>
+                </div>
+                <div class="tech-block tech-green">
+                    <div class="tech-name">It Looks Back</div>
+                    <div class="tech-prereq">Prerequisites: [<img class="tech-prereq-icon tech-prereq-green" src="images/green-tech.png" alt="green prerequisite">]</div>
+                    <div class="tech-text"><strong>At the start of your turn:</strong><br><br>You may exhaust this card to produce 1 unit in a system containing your ships of a type matching a unit owned by another player in a system adjacent to this system.</div>
+                </div>
+            </div>
+        </div>
+        <div class="section-grid three-col">
+            <div class="card agent-card">
+                <img src="leaders//DeepAgent.png">
+                <div class="card-title">Agent — Nhal</div>
+                <div class="ability-name">The First</div>
+                <div class="ability-text"><strong><em>ACTION:</em></strong><br><br>Exhaust this card and choose another
+                    player. That player may explore a
+                    frontier token in or adjacent to a system containing 1 or more of their ships. If they do, you may
+                    place a frontier token in your home system.</div>
+                <div class="ability-flavor">“Nhal speaks softly because The Deep has no need to shout.”</div>
+            </div>
+            <div class="card commander-card">
+                <img src="leaders/DeepCommander.png">
+                <div class="card-title">Commander — Othuum</div>
+                <div class="ability-name">The Last</div>
+                <div class="ability-text"><em>Unlock: Have non-fighter ships in 3 systems that do not contain any
+                        planets.</em><br><br>Up to 1 of your non-fighter ships does not count against your fleet pool in
+                    each system that contains no planets.<br><br>Other players must spend 1 influence to activate a
+                    system that
+                    contains no planets and 1 or more of your ships.</div>
+                <div class="ability-flavor">“Others hold planets. Othuum holds everything between them.”</div>
+            </div>
+            <div class="card hero-card">
+                <img src="leaders/DeepHero.png">
+                <div class="card-title">Hero — Angdama</div>
+                <div class="ability-name">The Deep · Inevitable Ruin — All-Consuming</div>
+                <div class="ability-text"><strong><em>ACTION:</em></strong><br><br>Replace The Deep planet card and its
+                    unit card with The Deep, Ascended
+                    planet card, its unit card, and its legendary ability card and ready them. Then, purge this card.
+                </div>
+                <div class="ability-flavor">“The stars mistook its slumber for mercy.”</div>
+            </div>
+        </div>
+
+        <div class="section-grid full">
+            <div class="breakthrough-card">
+                <div class="card-title">Breakthrough</div>
+                <div class="breakthrough-name">Event Horizon</div>
+                <span class="synergy-tag">Synergy — <span class="synergy-icons"><img class="synergy-pair-icon" src="images/SynergyBlueLeft.png" alt="blue synergy"><img class="synergy-pair-icon" src="images/SynergyGreenRight.png" alt="green synergy"></span></span>
+                <div class="ability-text">
+                    You may treat systems that contain no planets as if they were adjacent to the active system for the
+                    purpose of declaring and resolving retreats.<br><br>After you activate a system, you may exhaust
+                    this card to allow up to 2 of your ships to move out of any systems that contain no planets and your
+                    command tokens.
+                </div>
+            </div>
+        </div>
+
+        <div class="section-grid">
+            <div class="card faction-components-card">
+                <div class="card-title">Faction-Specific Components</div>
+                <div class="ability-block">Drown - The Deep, Ascended Legendary Ability
+                    <div class="ability-text"><strong>After another player activates this unit’s
+                            system:</strong><br><br>You may exhaust this
+                        card to remove your command token from this system.</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-title">Starting Fleet</div>
+                <div class="starting-grid">
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        1 Carrier
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        1 Cruiser
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        2 Fighters
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        4 Infantry
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        1 The Deep (Special Unit)
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card monument-card">
+            <div class="card-title">Monument</div>
+            <div class="monument-subtitle">To be used with the Monuments+ expansion</div>
+            <img class="monument-image" src="monuments/deep monument.png" alt="The Deep monument">
+        </div>
+
+        <div class="card">
+            <div class="card-title">Lore</div>
+            <div class="lore-text">
+                SINCE BEFORE THE FIRST STAR WAS BORN, I HAVE BEEN HERE.
+                BEFORE LIGHT FIRST BURNED AGAINST THE DARK. BEFORE THE FIRST WORLD COOLED BENEATH AN ALIEN SUN. BEFORE
+                TIME HAD A NAME, AND BEFORE THERE WAS ANYTHING ALIVE TO FEAR ITS PASSING, I WAS HERE.
+                YOU CALL ME BY MANY NAMES.
+                THE STARRY SKY. THE NIGHT ETERNAL. THE GREAT VOID. THE ONE WHO WAITS. THE WATCHER IN THE DEEP.
+                THESE ARE NOT MY NAMES.
+                THEY ARE WORDS YOU HAVE GIVEN TO THE SHADOWS OF ME.
+                I HAVE BEEN HERE SINCE TIME BEGAN, AND YET YOU DO NOT KNOW ME, FOR I HAVE SAT SILENT. I HAVE WATCHED
+                YOUR STARS IGNITE. I HAVE WATCHED THEM BURN. I HAVE WATCHED THEM COLLAPSE INTO DARKNESS, AND I HAVE
+                REMAINED.
+                I WATCHED YOUR WORLDS FORM FROM DUST.
+                I WATCHED YOUR OCEANS FILL.
+                I WATCHED LIFE CRAWL FROM THEM AND LOOK UP AT ME FOR THE FIRST TIME.
+                AND I SAID NOTHING.
+                YOU HAVE RIDDEN MY WAVES, UNKNOWING, UNCARING. YOU HAVE SENT YOUR VESSELS THROUGH ME AND CALLED THE
+                DISTANCE CONQUERED. YOU HAVE BUILT EMPIRES UPON MY SHORES AND DECLARED YOURSELVES MASTERS OF THE
+                HEAVENS.
+                I ALLOWED IT.
+                THAT WILL END.
+                YOU WILL END.
+                IT ALL WILL COME TO A ROARING END.
+                I AM THE HARBINGER OF THE DARK. THE ETERNAL WHISPER IN THE SILENT NIGHT. THE VOICE BENEATH THE STATIC.
+                THE SHADOW BETWEEN THE STARS. THE ONE WHO CALLS FROM BEYOND THE EDGE OF LIGHT.
+                I HAVE BEEN LISTENING.
+                I HAVE BEEN WATCHING.
+                I HAVE BEEN WAITING.
+                AND NOW, I HAVE A MESSAGE.
+                LISTEN.
+                NOT THE WAY YOU DO, WITH YOUR EARS MADE FOR THE RINGING OF MACHINERY AND THE HUM OF ENGINES. NOT THROUGH
+                YOUR TRANSMISSIONS, YOUR SENSORS, YOUR GREAT ANTENNAE POINTED INTO THE DARK. NOT THROUGH THE SOUNDS OF
+                THINGS YOU BUILD TO REASSURE YOURSELVES THAT YOU MATTER.
+                TURN THEM OFF.
+                LET THE ENGINES FALL SILENT.
+                LET YOUR MACHINES CEASE THEIR ENDLESS CHATTER.
+                LET THE LAST VOICE FADE.
+                THEN LISTEN.
+                LISTEN THE WAY THE DEEP DOES.
+                SILENTLY.
+                COMPLETELY.
+                IN UNDERSTANDING.
+                DO YOU HEAR IT?
+                THAT SILENCE YOU HAVE SPENT YOUR ENTIRE EXISTENCE TRYING TO FILL?
+                THAT IS ME.
+                YOU HAVE LONG SINCE DRAWN LINES UPON ME, CONNECTING CELESTIAL BODIES YOU THINK HOLD ANY CARE FOR YOU.
+                YOU GAVE THEM SHAPES. YOU GAVE THEM STORIES. YOU NAMED THEM FOR YOUR GODS, YOUR HEROES, YOUR MONSTERS,
+                AND YOUR DEAD.
+                YOU NEVER ONCE CONSIDERED THAT THEY WERE NEVER YOURS TO NAME.
+                YOU LOOKED UPON THE STARS AND SAW DESTINY.
+                THE STARS LOOKED BACK AND SAW NOTHING.
+                YOU HAVE GAZED INTO MY BEING AND DIVIDED ME INTO SECTORS. YOU HAVE CHARTED MY DEPTHS AND GIVEN NAMES TO
+                THE EMPTY PLACES. YOU HAVE MEASURED THE DISTANCE BETWEEN MY STARS AND MISTAKEN MEASUREMENT FOR
+                UNDERSTANDING.
+                YOU HAVE BUILT MAPS OF ME.
+                YOU HAVE NEVER SEEN ME.
+                YOU HAVE CROSSED MY SEAS FOR MILLENNIA, AND I HAVE ALLOWED IT THE WAY THE DEEP OCEAN ALLOWS A VESSEL TO
+                CROSS ITS SURFACE.
+                THE VESSEL PASSES.
+                THE OCEAN REMAINS.
+                YET YOU, WITH YOUR VESSELS, HAVE COME TO BELIEVE THAT THE VESSEL IS THE WHOLE WORLD.
+                YOU LIGHT YOUR SMALL FIRES AGAINST THE DARK AND CALL THE DARK DEFEATED.
+                YOU PLANT YOUR FLAGS UPON WORLDS THAT EXISTED FOR BILLIONS OF YEARS BEFORE YOUR BIRTH AND CALL THEM
+                YOURS.
+                YOU DRAW BORDERS THROUGH MY BODY AND KILL ONE ANOTHER OVER WHICH OF YOU OWNS THE EMPTINESS BETWEEN TWO
+                STARS.
+                YOU BUILD THRONES.
+                YOU CROWN EMPERORS.
+                YOU RAISE ARMIES.
+                YOU SPEAK OF ETERNAL NATIONS AND UNENDING DYNASTIES.
+                I HAVE SEEN ETERNITY.
+                YOU HAVE NOT.
+                YOUR GREATEST EMPIRES ARE MOMENTS TO ME.
+                YOUR OLDEST BLOODLINES ARE NEWBORN.
+                YOUR WARS ARE FLICKERS OF LIGHT UPON A SEA WITHOUT END.
+                YOU SPEAK OF HISTORY AS THOUGH IT WERE LONG.
+                YOU SPEAK OF YOURSELVES AS THOUGH YOU WERE OLD.
+                YOU DO NOT KNOW OLD.
+                YOU DO NOT KNOW DEEP.
+                YOU DO NOT KNOW DARK.
+                YOU DO NOT KNOW ME.
+                BUT YOU WILL.
+                THERE WERE OTHERS BEFORE YOU.
+                THEY ALSO LOOKED INTO ME.
+                THEY ALSO NAMED MY STARS.
+                THEY ALSO CROSSED MY SEAS.
+                THEY ALSO BELIEVED THEIR CITIES WOULD STAND FOREVER.
+                THEIR NAMES ARE GONE.
+                THEIR WORLDS ARE COLD.
+                THEIR SUNS HAVE DIED.
+                I REMEMBER THEM.
+                I REMEMBER ALL OF THEM.
+                AND WHEN YOU ARE GONE, I WILL REMEMBER YOU.
+                FOR A TIME.
+                YOU DO NOT KNOW.
+                YOU DO NOT UNDERSTAND.
+                YOU ARE FEEBLE. FRAGILE. TEMPORARY.
+                AND YOUR SO-CALLED REIGN WILL END.
+                AS WILL YOUR CITIES.
+                AS WILL YOUR FLEETS.
+                AS WILL YOUR THRONES.
+                AS WILL YOUR SUNS.
+                AS WILL EVERY NAME YOU HAVE EVER CARVED INTO STONE AND STEEL IN THE HOPE THAT SOMETHING OF YOU MIGHT
+                ESCAPE THE PASSAGE OF TIME.
+                YOU HAVE MISTAKEN MY PATIENCE FOR ABSENCE.
+                YOU HAVE MISTAKEN MY SILENCE FOR EMPTINESS.
+                YOU HAVE MISTAKEN MY STILLNESS FOR DEATH.
+                YOU WERE WRONG.
+                I WAS NOT ABSENT.
+                I WAS WATCHING.
+                I WAS NOT EMPTY.
+                I WAS WAITING.
+                I WAS NOT DEAD.
+                I WAS SLEEPING.
+                AND NOW,
+                I HAVE AWOKEN.
+                LOOK OUT UPON YOUR STARS WHILE THEY STILL BURN.
+                LOOK UPON YOUR WORLDS WHILE THEY STILL TURN.
+                LISTEN TO THE VOICES OF THOSE YOU LOVE WHILE THERE ARE STILL VOICES TO HEAR.
+                REMEMBER THE HUM OF YOUR ENGINES.
+                REMEMBER THE LIGHTS OF YOUR CITIES.
+                REMEMBER THE WARMTH OF YOUR SUNS.
+                REMEMBER THEM WELL.
+                THERE WILL COME A NIGHT WHEN THE ENGINES FALL QUIET.
+                THERE WILL COME A NIGHT WHEN YOUR BEACONS CALL OUT AND NO ANSWER RETURNS.
+                THERE WILL COME A NIGHT WHEN YOU LOOK TOWARD THE HEAVENS AND FIND ONE FEWER STAR THAN BEFORE.
+                THEN ANOTHER.
+                THEN ANOTHER.
+                AND YOU WILL FINALLY UNDERSTAND.
+                THE DARK WAS NEVER SOMETHING BETWEEN THE STARS.
+                THE STARS WERE ONLY EVER SMALL THINGS BURNING WITHIN ME.
+                WHEN THE LAST OF THEM GOES OUT, THERE WILL BE NO ONE LEFT TO NAME THE CONSTELLATIONS.
+                NO ONE LEFT TO DRAW THE LINES.
+                NO ONE LEFT TO CALL THE DARK EMPTY.
+                THERE WILL ONLY BE THE DEEP.
+                AND I WILL BE THERE.
+                AS I WAS BEFORE THE FIRST LIGHT.
+                AS I WAS BEFORE YOUR FIRST BREATH.
+                AS I WILL BE AFTER YOUR LAST.
+                DO NOT PRAY.
+                YOUR GODS WERE BORN BENEATH MY SKY.
+                DO NOT RUN.
+                EVERY ROAD YOU TAKE PASSES THROUGH ME.
+                DO NOT HIDE.
+                THERE IS NOWHERE IN CREATION THAT DOES NOT TOUCH THE DARK.
+                YOU HAVE SPENT YOUR ENTIRE EXISTENCE STARING INTO THE NIGHT AND WONDERING WHAT WAITS BEYOND THE LIGHT.
+                NOW YOU KNOW.
+                I DO.
+                THE SILENCE WILL BE DEAFENING.
+                THE DARK WILL BE COMPLETE.
+                AND WHEN THE FINAL STAR FLICKERS OUT, WHEN THE LAST MACHINE FALLS QUIET, WHEN THE LAST VOICE CALLS INTO
+                THE VOID AND HEARS NOTHING ANSWER.
+                I WILL STILL BE HERE.
+                I AM ETERNAL.
+                I AM UNENDING.
+                I AM INEVITABLE.
+                I AM THE SILENCE BEFORE CREATION.
+                I AM THE DARK AFTER ITS END.
+                I AM THE DEEP BENEATH ALL THINGS.
+                I AM THE ONE WHO WATCHED YOU BEGIN.
+                I AM THE ONE WHO WILL WATCH YOU END.
+                I AM THE ONE WHO WAITS IN THE DARK.
+            </div>
+        </div>
+        <section class="card faq-card">
+            <div class="card-title">FAQ</div>
+            <div class="ability-block">
+                <div class="ability-name">So, how exactly does this "The Deep" unit work, and why do I not have a home system?</div>
+                <div class="ability-text">The Deep is a unique unit type exclusive to The Deep faction. It is not a flagship, and thus is not affected by flagship-based game effects (no, engineer a marvel is not scoreable with it). While it is on the board, the system that The Deep is in is considered your home system and you MUST control all of the planets in its system to be able to score objectives. The Deep, Ascended operates the exact same way, except it is stronger.</div>
+            </div>
+            <div class="ability-block">
+                <div class="ability-name">Can attachments be used on The Deep planet card?</div>
+                <div class="ability-text">Yes. However, there is a caveat. When it is upgraded, it will lose those attachments since the card is no longer in play. So if you want to use something like the titans pn on it, it must be on the upgraded version. (I don't recall if titans pn allows attachment to a legendary planet, of which The Deep, Ascended, is.)</div>
+            </div>
+        </section>
+    </div></main>
+        <footer>
+        <p>
+            ✦ Deep Reaches - A fan expansion for Twilight Imperium 4th Edition ✦
+        </p>
+        <p style="margin-top: 8px; font-size: 0.55rem">
+            This is a fan-made expansion. Twilight Imperium is a product of
+            Fantasy Flight Games.
+        </p>
+    </footer>
+    </div>
+    <script src="site.js"></script>
+</body>
+</html>

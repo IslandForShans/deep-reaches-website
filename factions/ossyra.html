@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Reaches — The Choir of Ossyra</title>
+    <base href="../">
+    <link rel="icon" type="image/x-icon" href="images/faction-pack-icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="starfield"></div>
+    <div class="nebula"></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <nav class="site-menu" id="site-menu" aria-label="Site sections">
+        <a class="active" href="index.html">Factions</a>
+        <a class="" href="relics.html">Relics</a>
+        <a class="" href="explores.html">Explores</a>
+    </nav>
+    <div class="site-wrapper">
+        <header>
+            <p class="header-ornament">✦ Fan Expansion ✦</p>
+            <h1>Deep Reaches</h1>
+            <p class="subtitle">
+                A fan expansion for Twilight Imperium 4th Edition
+            </p>
+            <div class="header-divider">
+                <div class="diamond"></div>
+            </div>
+        </header>
+        <nav class="faction-nav">
+        <a class="faction-tab" href="factions/architects-of-ta.html">The Architects of Ta</a>
+        <a class="faction-tab" href="factions/ashen-legion.html">The Ashen Legion</a>
+        <a class="faction-tab" href="factions/ossyra.html">The Choir of Ossyra</a>
+        <a class="faction-tab" href="factions/crystellum.html">The Crystellum</a>
+        <a class="faction-tab" href="factions/deep.html">The Deep</a>
+        <a class="faction-tab" href="factions/dreaming-throne.html">The Dreaming Throne</a>
+        <a class="faction-tab" href="factions/iron-tide.html">The Iron Tide</a>
+        <a class="faction-tab" href="factions/jnahfa-bloom.html">The J'nahfa Bloom</a>
+        <a class="faction-tab" href="factions/netrunners.html">The Kha'Zyrr Net-Runners</a>
+        <a class="faction-tab" href="factions/migo.html">Mi-Go Yth</a>
+        <a class="faction-tab" href="factions/natau.html">The Natau Priesthood</a>
+        <a class="faction-tab" href="factions/valhavn.html">The Valhavn Star-Reavers</a>
+    </nav><main class="faction-display"><div class="faction-panel active" id="panel-ossyra">
+        <div class="faction-hero" style="--faction-color: rgba(214, 218, 207, 0.10)">
+            <div class="faction-hero-inner">
+                <img src="images/choir-icon.png" width="150px">
+                <h2 class="faction-name">The Choir of Ossyra</h2>
+                <p class="faction-quote">“Sing for the dead, O’ living, for they are listening.” — Mortua of the
+                    Tributary</p>
+                <div class="faction-stats">
+                    <div class="stat-item"><span class="stat-label">Commodities</span><span class="stat-value">3</span>
+                    </div>
+                    <div class="stat-item"><span class="stat-label">Home System</span><span class="stat-value">Ossyra ·
+                            Vigil · Cineris</span></div>
+                    <div class="stat-item"><span class="stat-label">Starting Tech</span><span class="stat-value">Choose
+                            1 <span class="tech-badge tech-red">Red</span> technology with no more than 1
+                            prerequisite</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-grid">
+            <div class="card">
+                <div class="card-title">Faction Abilities</div>
+                <div class="ability-block">
+                    <div class="ability-name">Death’s Refrain</div>
+                    <div class="ability-text"><strong>During the “Repair Units” step of the status
+                            phase:</strong><br><br>You may choose up to 2
+                        of your damaged units on the game board; those units are not repaired.</div>
+                </div>
+                <div class="ability-block">
+                    <div class="ability-name">Morbid Harmony</div>
+                    <div class="ability-text"><strong>At the end of your turn:</strong><br><br>If you have more damaged
+                        units with SUSTAIN
+                        DAMAGE on the board than not damaged, flip your faction technologies and mech to their requiem
+                        side, otherwise, flip them to their lament side; the other side has no effect.</div>
+                </div>
+                <div class="ability-block">
+                    <div class="ability-name">Hallowed Notes</div>
+                    <div class="ability-text">You begin the game with your faction technologies and mech on their lament side.</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-title">Home System</div>
+                <div class="home-system">
+                    <div class="planet-block">
+                        <img src="planets/ossyra.png" width="150px" height="150px">
+                        <div class="planet-name">Ossyra</div>
+                        <div class="planet-values">
+                            <div class="planet-val"><span class="planet-val-label planet-resource-label">Res</span><span
+                                    class="planet-val-num">2</span></div>
+                            <div class="planet-val"><span class="planet-val-label planet-influence-label">Inf</span><span
+                                    class="planet-val-num">1</span></div>
+                        </div>
+                        <p class="planet-flavor">“O’ death, I hear your voice.”</p>
+                    </div>
+                    <div class="planet-block">
+                        <img src="planets/vigilum.png" width="150px" height="150px">
+                        <div class="planet-name">Vigil</div>
+                        <div class="planet-values">
+                            <div class="planet-val"><span class="planet-val-label planet-resource-label">Res</span><span
+                                    class="planet-val-num">1</span></div>
+                            <div class="planet-val"><span class="planet-val-label planet-influence-label">Inf</span><span
+                                    class="planet-val-num">2</span></div>
+                        </div>
+                        <p class="planet-flavor">“O’ death, I feel your sting.”</p>
+                    </div>
+                    <div class="planet-block">
+                        <img src="planets/cineris.png" width="150px" height="150px">
+                        <div class="planet-name">Cineris</div>
+                        <div class="planet-values">
+                            <div class="planet-val"><span class="planet-val-label planet-resource-label">Res</span><span
+                                    class="planet-val-num">1</span></div>
+                            <div class="planet-val"><span class="planet-val-label planet-influence-label">Inf</span><span
+                                    class="planet-val-num">0</span></div>
+                        </div>
+                        <p class="planet-flavor">“O’ death, I see your shape.”</p>
+                    </div>
+                </div><br>
+                <div class="card-title">Promissory Note</div>
+                <div class="promissory-card">
+                    <div class="timing-tag">Timing - When one of your non-fighter ships would be destroyed during combat
+                    </div>
+                    <div class="promissory-note-name">Dearly Departed</div>
+                    <div class="ability-text">You may place this card faceup in your play area instead. At the
+                        end of your turn, return this card to the Ossyra player.</div>
+                </div>
+            </div>
+        </div>
+        <div class="section-grid">
+            <div class="card">
+                <div class="card-title">Unique Units</div>
+                <div class="unit-block">
+                    <div class="unit-name">Sepulchre</div>
+                    <div class="unit-type">Flagship</div>
+                    <div class="unit-text" style="margin-top: 8px;">If there are more damaged non-fighter ships than not
+                        damaged non-fighter
+                        ships in this system, this unit rolls 1 additional combat die. Otherwise, apply +1 to this
+                        unit’s combat rolls.</div>
+                    <div class="unit-stats">
+                        <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                class="unit-stat-val">8</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                class="unit-stat-val">6(x2)</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Move</span><span
+                                class="unit-stat-val">1</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Capacity</span><span
+                                class="unit-stat-val">4</span></div>
+                    </div>
+                    <div class="unit-abilities">
+                        <span class="unit-ability-tag">Sustain Damage</span>
+                    </div>
+                </div>
+                <div class="unit-block mech-unit">
+                    <div class="unit-name">Elegy (Lament)</div>
+                    <div class="unit-type">Mech</div>
+                    <div class="unit-text" style="margin-top: 8px;"><strong>After this unit uses its SUSTAIN DAMAGE
+                            ability
+                            during ground combat:</strong><br><br>You may destroy 1 of your opponent's ground forces on
+                        this
+                        planet.
+                    </div>
+                    <div class="unit-stats">
+                        <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                class="unit-stat-val">2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                class="unit-stat-val">6</span></div>
+                    </div>
+                    <div class="unit-abilities">
+                        <span class="unit-ability-tag">Sustain Damage</span>
+                    </div>
+                </div>
+                <div class="unit-block mech-unit">
+                    <div class="unit-name">Elegy (Requiem)</div>
+                    <div class="unit-type">Mech</div>
+                    <div class="unit-text" style="margin-top: 8px;"><strong>After this unit uses its SUSTAIN DAMAGE
+                            ability during
+                            ground combat:</strong><br><br>You may place 1 infantry on this planet.</div>
+                    <div class="unit-stats">
+                        <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                class="unit-stat-val">2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                class="unit-stat-val">6</span></div>
+                    </div>
+                    <div class="unit-abilities">
+                        <span class="unit-ability-tag">Sustain Damage</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-title">Technologies</div>
+                <div class="tech-block tech-yellow">
+                    <div class="tech-name">Tomb Resonance (Lament)</div>
+                    <div class="tech-prereq">Prerequisites: [<img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite"><img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite">]</div>
+                    <div class="tech-text"><strong>When 1 or more of your units use their PRODUCTION
+                            ability:</strong><br><br>You may damage up to 2 ships in that system. Reduce the combined
+                        cost of the produced
+                        units by 1 for each ship damaged this way.</div>
+                </div>
+                <div class="tech-block tech-yellow">
+                    <div class="tech-name">Tomb Resonance (Requiem)</div>
+                    <div class="tech-prereq">Prerequisites: [<img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite"><img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite">]</div>
+                    <div class="tech-text"><strong>When 1 or more of
+                            your units use their PRODUCTION ability:</strong><br><br>You may repair up to 2 damaged
+                        ships in that system.
+                        Reduce the combined cost of the produced units by 1 for each ship repaired this way.</div>
+                </div>
+                <div class="tech-block tech-red">
+                    <div class="tech-name">Oblivion’s Echo (Lament)</div>
+                    <div class="tech-prereq">Prerequisites: [<img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite"><img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite"><img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite">]</div>
+                    <div class="tech-text"><strong>After 1 of your ships uses its SUSTAIN DAMAGE
+                            ability:</strong><br><br>You may exhaust this card and choose 1 of your opponent's ships
+                        that is not damaged in
+                        the active system that has SUSTAIN DAMAGE and damage that ship.</div>
+                </div>
+                <div class="tech-block tech-red">
+                    <div class="tech-name">Oblivion’s Echo (Requiem)</div>
+                    <div class="tech-prereq">Prerequisites: [<img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite"><img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite"><img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite">]</div>
+                    <div class="tech-text"><strong>After 1 of your ships uses its SUSTAIN DAMAGE
+                            ability:</strong><br><br>You may exhaust this card and repair 1 of
+                        your other damaged ships in the active system. If you do, produce 1 hit against your opponent’s
+                        ships.</div>
+                </div>
+            </div>
+        </div>
+        <div class="section-grid three-col">
+            <div class="card agent-card">
+                <img src="leaders/ChoirAgent.png">
+                <div class="card-title">Agent — Lyra of the Crypt</div>
+                <div class="ability-name">The Keeper in Silence</div>
+                <div class="ability-text"><strong>At the start of a player’s turn:</strong><br><br>You may exhaust this
+                    card to allow that player to repair 1 of their damaged ships on the game board. If that player was
+                    another player, you may ready 1 exhausted planet you control with a resource value less than that
+                    ship's cost.</div>
+                <div class="ability-flavor">“Be still, O’ living one. The pain shall pass, but its song shall remain.”
+                </div>
+            </div>
+            <div class="card commander-card">
+                <img src="leaders/ChoirCommander.png">
+                <div class="card-title">Commander — Keyn of the Hollow</div>
+                <div class="ability-name">The Watcher in Silence</div>
+                <div class="ability-text"><em>Unlock: There are 3 damaged ships on the game
+                        board.</em><br><br>Apply +1 to your damaged ships combat rolls. Your ships gain +1 to their printed capacity value while not damaged.</div>
+                <div class="ability-flavor">“I have heard ten thousand final breaths. Not one was truly silent.”</div>
+            </div>
+            <div class="card hero-card">
+                <img src="leaders/ChoirHero.png">
+                <div class="card-title">Hero — Mortua of the Tributary</div>
+                <div class="ability-name">The Conductor · Funeral Procession — Last Communion</div>
+                <div class="ability-text"><strong>At the start of a space combat you are participating
+                        in:</strong><br><br>Place this card near the game board. Then, damage all of your opponent’s
+                    ships in this system. Your damaged units, and units they transport, may move out of systems that
+                    contain your command tokens. At the end of this game round, purge this card.</div>
+                <div class="ability-flavor">“Let the stars tremble, let the heavens weep. The final movement has begun.”
+                </div>
+            </div>
+        </div>
+
+        <div class="section-grid full">
+            <div class="breakthrough-card">
+                <div class="card-title">Breakthrough</div>
+                <div class="breakthrough-name">Cenotaph Circuit</div>
+                <span class="synergy-tag">Synergy — <span class="synergy-icons"><img class="synergy-pair-icon" src="images/SynergyRedLeft.png" alt="red synergy"><img class="synergy-pair-icon" src="images/SynergyBlueRight.png" alt="blue synergy"></span></span>
+                <div class="ability-text">
+                    At any time, you may exhaust this card to either repair up to 2 of your damaged ships, or damage up to 2 of your ships that have SUSTAIN DAMAGE.
+                </div>
+            </div>
+        </div>
+
+        <div class="section-grid">
+            <div class="card faction-components-card">
+                <div class="card-title">Faction-Specific Components</div>
+                <div class="ability-text">No faction specific components.
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-title">Starting Fleet</div>
+                <div class="starting-grid">
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        1 Carrier
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        1 Dreadnought
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        2 Fighters
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        3 Infantry
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        1 Space Dock
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card monument-card">
+            <div class="card-title">Monument</div>
+            <div class="monument-subtitle">To be used with the Monuments+ expansion</div>
+            <img class="monument-image" src="monuments/ossyra monument.png" alt="Choir of Ossyra monument">
+        </div>
+
+        <div class="card">
+            <div class="card-title">Lore</div>
+            <div class="lore-text">
+                Before the empire fell, Ossyrus was a quiet place of three worlds, terraced farms, deep quarries, and
+                one old shipyard that built hulls for other people’s navies. Its true export was grief. Lazax houses
+                sent to Ossyra for their funeral compositions the way other worlds sent for wine or steel, and a noble
+                was not considered properly buried until an Ossyran hand had written the farewell. The people asked
+                little of the empire in return, and the empire never inquired what it cost to be so good at sorrow.
+                <br><br>The Twilight Wars reached them late, and they arrived as wreckage. Rival fleets fought through
+                the
+                system’s lanes for the better part of a generation, and the dead came down in their thousands: soldiers
+                of a dozen navies who owed Ossyrus nothing, strangers no one on the three worlds was obliged to bury.
+                The Ossyrans went out and gathered them anyway. Small boats worked the debris fields through the worst
+                of the fighting, and a singer rode in every one, because an Ossyran could not bear that a life should
+                end with no one present to mark it. They buried the raiders who had burned their harvests. They buried
+                the crews who fled the system and left them to starve. By the time the fighting moved on, more than two
+                hundred thousand strangers lay in Ossyran ground, and a third of the living had been lost in the
+                gathering.
+                <br><br>The Eternal Synod grew out of those years. No one founded it so much as it assembled itself, out
+                of boat
+                crews and singers and surviving families who had no better name for what they had become. Its central
+                teaching is modest. Death is not an interruption of the universe’s work but a part of it, and the one
+                thing the living truly owe the world is their full attention when it comes. From that single idea the
+                Synod has drawn everything else: the long rites of mourning, the custom of carrying a loss for a full
+                season before seeking relief from it, the rule that an enemy’s grief is as worthy as a friend’s.
+                <br><br>The Synod keeps no throne. Authority passes to whichever singer the choirs of all three worlds
+                can agree
+                to follow, and the Grand Conductor holds the title only so long as the others are willing to keep time.
+                Mortua’s critics say the choirs follow out of habit. Admirers say that anyone who has stood at that many
+                deathbeds has earned the right to be believed.
+                <br><br>The Ossyrans never wanted an army. But when the successor powers turned back toward the system,
+                hungry
+                for its shipyard and its position on the lanes, the Synod learned something about itself: people who
+                have sat with the dying all their lives are not easily frightened by one more death. Ossyran war is
+                liturgy. Fleets enter an engagement in a prescribed order and at a prescribed pace, and they accept
+                their injuries the way the Synod accepts loss, unhurried, carrying them until the proper moment instead
+                of pretending they are not there. Opposing commanders find it unnerving. The Ossyrans do not seem to be
+                fighting for ground or glory. They seem to be keeping an appointment.
+                <br><br>What follows a battle disturbs their enemies more. The Choir gathers the dead of every side and
+                records
+                their names where names can be found. Crews who survive to see it rarely forget it: a train of small
+                craft moving slowly through the wreckage, and the same fleet that fought them hours before now tending
+                to their friends. The Synod does this to win nothing. It does it because it cannot imagine doing
+                otherwise.
+                <br><br>Out in the wider galaxy, the Choir is difficult to love. Its envoys attend the funeral of every
+                power,
+                invited or not, and they arrive faster than any relief fleet. Some call this the most selfless courtesy
+                in known space. Others call the Ossyrans carrion singers and say they follow wars the way gulls follow
+                ships. The Synod bears both judgments with equal patience. Only the Nekro Virus has provoked something
+                harder in them. The Ossyrans have never raised a voice against it, but their envoys have been known to
+                quietly leave a chamber when its representative speaks.
+                <br><br>Mortua believes the wars now gathering along every border are different in kind from the ones
+                that made
+                the Synod: not a fever that will break, but the beginning of a dying larger than anything the Ossyrans
+                have yet attended. The Grand Conductor does not claim the Choir can prevent it. The claim is only that
+                the Choir can be present, and presence is the only thing the Synod has ever offered. No one has yet died
+                within its reach and gone unmourned. It means to keep that record unbroken for as long as there is
+                anyone left to keep it.
+            </div>
+        </div>
+        <section class="card faq-card">
+            <div class="card-title">FAQ</div>
+            <div class="ability-text">No faction-specific FAQ entries have been added yet.</div>
+        </section>
+    </div></main>
+        <footer>
+        <p>
+            ✦ Deep Reaches - A fan expansion for Twilight Imperium 4th Edition ✦
+        </p>
+        <p style="margin-top: 8px; font-size: 0.55rem">
+            This is a fan-made expansion. Twilight Imperium is a product of
+            Fantasy Flight Games.
+        </p>
+    </footer>
+    </div>
+    <script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Reaches — The Dreaming Throne</title>
+    <base href="../">
+    <link rel="icon" type="image/x-icon" href="images/faction-pack-icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="starfield"></div>
+    <div class="nebula"></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <nav class="site-menu" id="site-menu" aria-label="Site sections">
+        <a class="active" href="index.html">Factions</a>
+        <a class="" href="relics.html">Relics</a>
+        <a class="" href="explores.html">Explores</a>
+    </nav>
+    <div class="site-wrapper">
+        <header>
+            <p class="header-ornament">✦ Fan Expansion ✦</p>
+            <h1>Deep Reaches</h1>
+            <p class="subtitle">
+                A fan expansion for Twilight Imperium 4th Edition
+            </p>
+            <div class="header-divider">
+                <div class="diamond"></div>
+            </div>
+        </header>
+        <nav class="faction-nav">
+        <a class="faction-tab" href="factions/architects-of-ta.html">The Architects of Ta</a>
+        <a class="faction-tab" href="factions/ashen-legion.html">The Ashen Legion</a>
+        <a class="faction-tab" href="factions/ossyra.html">The Choir of Ossyra</a>
+        <a class="faction-tab" href="factions/crystellum.html">The Crystellum</a>
+        <a class="faction-tab" href="factions/deep.html">The Deep</a>
+        <a class="faction-tab" href="factions/dreaming-throne.html">The Dreaming Throne</a>
+        <a class="faction-tab" href="factions/iron-tide.html">The Iron Tide</a>
+        <a class="faction-tab" href="factions/jnahfa-bloom.html">The J'nahfa Bloom</a>
+        <a class="faction-tab" href="factions/netrunners.html">The Kha'Zyrr Net-Runners</a>
+        <a class="faction-tab" href="factions/migo.html">Mi-Go Yth</a>
+        <a class="faction-tab" href="factions/natau.html">The Natau Priesthood</a>
+        <a class="faction-tab" href="factions/valhavn.html">The Valhavn Star-Reavers</a>
+    </nav><main class="faction-display"><div class="faction-panel active" id="panel-dreaming">
+                <div class="faction-hero" style="--faction-color: rgba(36, 139, 127, 0.13)">
+                    <div class="faction-hero-inner">
+                        <img src="images/dream-icon.png" width="150px">
+                        <h2 class="faction-name">The Dreaming Throne</h2>
+                        <p class="faction-quote">
+                            "In the depths between stars, something stirs in eternal
+                            slumber. — Arch-Somnolent Vekhor Tal"
+                        </p>
+                        <div class="faction-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">Commodities</span><span class="stat-value">3</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Home System</span><span class="stat-value">Xyl'ath · Kath'ulun
+                                    | Nebula</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Starting Tech</span><span class="stat-value"><span
+                                        class="tech-badge tech-blue">Gravity Drive</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card-title">Faction Abilities</div>
+                        <div class="ability-block">
+                            <div class="ability-name">Dream Nexus</div>
+                            <div class="ability-text">
+                                Systems that contain a nexus token are nebulae. Your ships' movement is not affected by
+                                these nebulae.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">The Waking</div>
+                            <div class="ability-text">
+                                <strong>At the end of the status phase:</strong><br><br>Any player with
+                                ships in a system that contains a nexus token may remove 1 token from 1 of those
+                                systems.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Incomprehensible Form</div>
+                            <div class="ability-text">
+                                <strong>When 1 of your ships would be destroyed during space combat:</strong><br><br>You
+                                may insteaad remove 1
+                                nexus token from the active system.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">Home System</div>
+                        <div class="home-system">
+                            <div class="planet-block">
+                                <img src="planets/xylath.png" style="width: 150px; height: 150px;">
+                                <div class="planet-name">Xyl'ath</div>
+                                <div class="planet-values">
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-resource-label">Res</span><span class="planet-val-num">3</span>
+                                    </div>
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-influence-label">Inf</span><span class="planet-val-num">0</span>
+                                    </div>
+                                </div>
+                                <p class="planet-flavor">
+                                    "The oceans here are black as void. The cities that once
+                                    crowned its surface now lie drowned beneath leagues of
+                                    lightless water."
+                                </p>
+                            </div>
+                            <div class="planet-block">
+                                <img src="planets/kathulun.png" style="width: 150px; height: 150px;">
+                                <div class="planet-name">Kath'ulun</div>
+                                <div class="planet-values">
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-resource-label">Res</span><span class="planet-val-num">0</span>
+                                    </div>
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-influence-label">Inf</span><span class="planet-val-num">3</span>
+                                    </div>
+                                </div>
+                                <p class="planet-flavor">
+                                    "A barren moon, wind-scoured and lifeless. Yet its surface
+                                    crawls with symbols — mathematical proofs etched into stone
+                                    describing geometries that should not exist."
+                                </p>
+                            </div>
+                        </div>
+                        <br />
+                        <div class="card-title">Promissory Note</div>
+                        <div class="promissory-card">
+                            <span class="timing-tag">Timing — Immediate</span>
+                            <div class="promissory-note-name">Visions</div>
+                            <div class="ability-text">
+                                When you gain this card, place it face up in your play area.
+                                While this card is in your play area, your ships' movement is not affected by nebulae.
+                                If you activate a system that contains 1 or more of the Dreaming Throne player’s units,
+                                return this card to the Dreaming Throne player.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card-title">Unique Units</div>
+                        <div class="unit-block">
+                            <div class="unit-name">Nyar'zathul, the Crawling Dream</div>
+                            <div class="unit-type">Flagship</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">8</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">5×2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Move</span><span class="unit-stat-val">1</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Capacity</span><span class="unit-stat-val">3</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Sustain Damage</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                This unit is also a nexus token; it cannot be affected by abilities that place or move
+                                nexus tokens. If it is removed using Incomprehensible Form, produce 1 hit and assign it
+                                to 1 of your opponent’s ships.
+                            </div>
+                        </div>
+                        <div class="unit-block">
+                            <div class="unit-name">Liturgy I</div>
+                            <div class="unit-type">Destroyer</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">1</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">9</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Move</span><span class="unit-stat-val">2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Capacity</span><span class="unit-stat-val">1</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Anti-Fighter Barrage 9×2</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                <strong>At the end of a tactical action in this unit's system:</strong><br><br>If it is
+                                a non-home system, you
+                                may place or move 1 nexus token into this system.
+                            </div>
+                        </div>
+
+                        <div class="unit-block mech-unit">
+                            <div class="unit-name">The Recurring</div>
+                            <div class="unit-type">Mech</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">6</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Sustain Damage</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                <strong>When this unit would be destroyed:</strong><br><br>You may spend
+                                1 influence to instead place it on another planet in a system that contains a nexus
+                                token.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">Technologies</div>
+                        <div class="tech-block tech-unit">
+                            <div class="tech-name">Liturgy II</div>
+                            <div class="unit-type">Destroyer</div>
+                            <div class="tech-prereq">
+                                Prerequisites: [<img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite"><img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite">]
+                            </div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">1</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">8</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Move</span><span class="unit-stat-val">3</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Capacity</span><span class="unit-stat-val">1</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Anti-Fighter Barrage 6(x3)</span>
+                            </div>
+                            <div class="tech-text">
+                                <strong>At the end of a tactical action in this unit's system:</strong><br><br>You may
+                                place or move 1 nexus
+                                token
+                                into a non-home system that contains 1 or more of your ships and no other player's
+                                ships.
+                            </div>
+                        </div>
+                        <div class="tech-block tech-blue">
+                            <div class="tech-name">Non-Euclidean Geometries</div>
+                            <div class="tech-prereq">
+                                Prerequisites: [<img class="tech-prereq-icon tech-prereq-blue" src="images/blue-tech.png" alt="blue prerequisite"><img class="tech-prereq-icon tech-prereq-blue" src="images/blue-tech.png" alt="blue prerequisite"><img class="tech-prereq-icon tech-prereq-blue" src="images/blue-tech.png" alt="blue prerequisite">]
+                            </div>
+                            <div class="tech-text">
+                                <strong>During your tactical actions:</strong><br><br>Apply +1 to the move value of any
+                                ship that starts its
+                                movement in a system that contains 1 or more of your nexus tokens.<br><br><strong>After you activate a system:</strong><br><br>You may treat
+                                nebulae
+                                as adjacent to each other until the end of this tactical action.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid three-col">
+                    <div class="card agent-card">
+                        <img src="leaders/DreamingAgent.png">
+                        <div class="card-title">Agent — Xal'thuun</div>
+                        <div class="ability-name" style="margin-bottom: 8px">
+                            Dream-Seeker
+                        </div>
+                        <div class="ability-text">
+                            <strong>During the "Movement" step of any player's tactical action:</strong>
+                            <br><br>You
+                            may exhaust this card to allow that player to choose 1
+                            non-home system that contains an anomaly. That player ignores
+                            any movement effects of that anomaly in that system during this
+                            tactical action.
+                        </div>
+                        <div class="ability-flavor">
+                            "I do not move. I simply am where the Throne dreams me to be."
+                        </div>
+                    </div>
+                    <div class="card commander-card">
+                        <img src="leaders/DreamingCommander.png">
+                        <div class="card-title">Commander — Thul'morah</div>
+                        <div class="ability-name" style="margin-bottom: 8px">
+                            The Awakened One
+                        </div>
+                        <div class="ability-text">
+                            <em>Unlock: Have ships in 2 different non-home anomalies.</em><br><br><strong>When you cast
+                                votes on an agenda:</strong><br><br>Cast an additional number of
+                            votes equal to the number of planets in
+                            systems that contain 1 or more of your nexus tokens.
+                        </div>
+                        <div class="ability-flavor">
+                            "You think you have agency. But I have already seen how you will
+                            choose."
+                        </div>
+                    </div>
+                    <div class="card hero-card">
+                        <img src="leaders/DreamingHero.png">
+                        <div class="card-title">Hero — Shuulgoroth</div>
+                        <div class="ability-name" style="margin-bottom: 8px; text-align: center;">
+                            The Nightmare Made Flesh <br>· <br>Reality Unbound - Unknown Geometries
+                        </div>
+                        <div class="ability-text">
+                            <strong><em>ACTION:</em></strong>
+                            <br><br>Place or move up to 3 of your nexus tokens into any
+                            non-home systems. Then, you
+                            may place your flagship and up to 3 destroyers in any system
+                            that contains a planet you control. If that system contains
+                            another player's ships, resolve combat. Then, purge
+                            this card.
+                        </div>
+                        <div class="ability-flavor">
+                            "I am the Throne's attention given form. Where I am, the dream
+                            becomes reality."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid full">
+                    <div class="breakthrough-card">
+                        <div class="card-title">Breakthrough</div>
+                        <div class="breakthrough-name">Dream-Space Convergence</div>
+                        <span class="synergy-tag">Synergy — <span class="synergy-icons"><img class="synergy-pair-icon" src="images/SynergyBlueLeft.png" alt="blue synergy"><img class="synergy-pair-icon" src="images/SynergyGreenRight.png" alt="green synergy"></span></span>
+                        <div class="ability-text">
+                            <strong><em>ACTION:</em></strong>
+                            <br><br>Exhaust this card to move 1 nexus token into a system that contains a planet you
+                            control.
+                            <br><br>When you win a combat as the defender in a system that contains a nexus token,
+                            you may exhaust this card to remove your command token from that system and return it to
+                            your reinforcements.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card faction-components-card">
+                        <div class="card-title">Faction-Specific Components</div>
+                        <div class="ability-text">No additional faction-specific components.</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Starting Fleet</div>
+                        <div class="starting-grid">
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Carrier
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Destroyer
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                2 Fighters
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                3 Infantry
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 PDS
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Space Dock
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card monument-card">
+                    <div class="card-title">Monument</div>
+                    <div class="monument-subtitle">To be used with the Monuments+ expansion</div>
+                    <img class="monument-image" src="monuments/dream monument.png" alt="Dreaming Throne monument">
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Lore</div>
+                    <div class="lore-text">
+                        In the voids between stars, where gravity falters and light thins
+                        to nothing, the structure of reality weakens. Space folds where it
+                        should not. Time hesitates. Cause and effect lose their certainty.
+                        These fractures are not accidents of nature, but scars left by
+                        something far older than the stars themselves.<br /><br />Within
+                        these seams of existence lies the Dreaming Throne. It is not a
+                        ruler, nor a monument, nor a place that can be reached. It is a
+                        presence that exists beyond conventional distance, embedded in the
+                        underlying framework of the universe. The Throne does not act
+                        through intention or command. It dreams. And those dreams exert
+                        pressure upon reality, reshaping it in subtle and catastrophic
+                        ways.<br /><br />Most minds recoil from even the faintest contact
+                        with these ripples. A few do not. Through dreams, hallucinations,
+                        or moments of impossible clarity, certain individuals perceive a
+                        horizon that thinks. A presence vast enough that entire histories
+                        bend beneath its imagined weight. To encounter it is to be
+                        altered, not by madness, but by understanding that cannot be
+                        unlearned.<br /><br />The first worlds to feel this influence
+                        were unremarkable and vulnerable. Their aging star faltered, and
+                        where energy waned, the boundaries of reality thinned. Storms
+                        formed that defied natural law. Oceans rose and consumed ancient
+                        cities. On a barren sister world, impossible symbols emerged
+                        across the surface, equations etched into stone that described
+                        shapes space was never meant to contain.<br /><br />Those who
+                        studied these signs did not receive instruction. They received
+                        insight. They learned to move through angles that should not
+                        exist, to treat distance as suggestion rather than law. These
+                        discoveries spread quietly, shared among those capable of
+                        perceiving them. A network formed, bound not by doctrine, but by
+                        shared experience.<br /><br />The influence did not spread
+                        through conquest or persuasion. It spread through proximity.
+                        Exposure alone was enough to awaken something dormant. Those
+                        affected returned to their lives outwardly unchanged, yet their
+                        decisions began to align in subtle ways. Political outcomes
+                        shifted. Conflicts resolved unexpectedly. Discoveries emerged
+                        that defied established logic. No coordination could be proven,
+                        yet patterns became impossible to ignore.<br /><br />What the
+                        Dreaming Throne desires remains unknown. Some believe it is
+                        indifferent, its influence no more deliberate than gravity.
+                        Others fear it is slowly becoming aware, using altered minds as
+                        instruments to perceive the universe it has shaped but never
+                        witnessed.<br /><br />If that awareness completes, the
+                        consequences are beyond prediction.<br /><br />The Dreaming
+                        Throne does not command. It does not threaten. It does not
+                        persuade.<br /><br />It exists. And existence, at that scale, is
+                        enough.
+                    </div>
+                </div>
+                <section class="card faq-card">
+                    <div class="card-title">FAQ</div>
+                    <div class="ability-block">
+                        <div class="ability-name">Can a nexus token be placed in a nebula to ignore the effects of the nebula tile?</div>
+                        <div class="ability-text">Yes. The same way that cabal can ignore the cormund rift with a dock on cormund.</div>
+                    </div>
+                </section>
+            </div></main>
+        <footer>
+        <p>
+            ✦ Deep Reaches - A fan expansion for Twilight Imperium 4th Edition ✦
+        </p>
+        <p style="margin-top: 8px; font-size: 0.55rem">
+            This is a fan-made expansion. Twilight Imperium is a product of
+            Fantasy Flight Games.
+        </p>
+    </footer>
+    </div>
+    <script src="site.js"></script>
+</body>
+</html>

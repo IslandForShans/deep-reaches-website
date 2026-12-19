@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Reaches — The Crystellum</title>
+    <base href="../">
+    <link rel="icon" type="image/x-icon" href="images/faction-pack-icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="starfield"></div>
+    <div class="nebula"></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <nav class="site-menu" id="site-menu" aria-label="Site sections">
+        <a class="active" href="index.html">Factions</a>
+        <a class="" href="relics.html">Relics</a>
+        <a class="" href="explores.html">Explores</a>
+    </nav>
+    <div class="site-wrapper">
+        <header>
+            <p class="header-ornament">✦ Fan Expansion ✦</p>
+            <h1>Deep Reaches</h1>
+            <p class="subtitle">
+                A fan expansion for Twilight Imperium 4th Edition
+            </p>
+            <div class="header-divider">
+                <div class="diamond"></div>
+            </div>
+        </header>
+        <nav class="faction-nav">
+        <a class="faction-tab" href="factions/architects-of-ta.html">The Architects of Ta</a>
+        <a class="faction-tab" href="factions/ashen-legion.html">The Ashen Legion</a>
+        <a class="faction-tab" href="factions/ossyra.html">The Choir of Ossyra</a>
+        <a class="faction-tab" href="factions/crystellum.html">The Crystellum</a>
+        <a class="faction-tab" href="factions/deep.html">The Deep</a>
+        <a class="faction-tab" href="factions/dreaming-throne.html">The Dreaming Throne</a>
+        <a class="faction-tab" href="factions/iron-tide.html">The Iron Tide</a>
+        <a class="faction-tab" href="factions/jnahfa-bloom.html">The J'nahfa Bloom</a>
+        <a class="faction-tab" href="factions/netrunners.html">The Kha'Zyrr Net-Runners</a>
+        <a class="faction-tab" href="factions/migo.html">Mi-Go Yth</a>
+        <a class="faction-tab" href="factions/natau.html">The Natau Priesthood</a>
+        <a class="faction-tab" href="factions/valhavn.html">The Valhavn Star-Reavers</a>
+    </nav><main class="faction-display"><div class="faction-panel active" id="panel-crystellum">
+                <div class="faction-hero" style="--faction-color: rgba(42, 116, 196, 0.11)">
+                    <div class="faction-hero-inner">
+                        <img src="images/cryst-icon.png" width="375px">
+                        <h2 class="faction-name">The Crystellum</h2>
+                        <p class="faction-quote">
+                            "From each shard, strength is born. — Ancient Crystellum
+                            Proverb"
+                        </p>
+                        <div class="faction-stats">
+                            <div class="stat-item">
+                                <span class="stat-label">Commodities</span><span class="stat-value">3</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Home System</span><span class="stat-value">Prisma ·
+                                    Spire</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-label">Starting Tech</span><span class="stat-value">
+                                    <span class="tech-badge tech-blue">Antimass Deflectors</span>
+                                    <span class="tech-badge tech-yellow">Sarween Tools</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card-title">Faction Abilities</div>
+                        <div class="ability-block">
+                            <div class="ability-name">Fragmentation</div>
+                            <div class="ability-text">
+                                <strong>After one of your non-fighter ships is destroyed:</strong><br><br>Capture 1
+                                fighter from the supply.
+                            </div>
+                        </div>
+                        <div class="ability-block">
+                            <div class="ability-name">Pieces of a Whole</div>
+                            <div class="ability-text">
+                                <strong>At the start of space combat:</strong><br><br>You may remove up to 2 captured
+                                fighters from your
+                                faction
+                                sheet and place them in that system.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">Home System</div>
+                        <div class="home-system">
+                            <div class="planet-block">
+                                <img src="planets/prism.png" style="width: 150px; height: 150px;">
+                                <div class="planet-name">Prisma</div>
+                                <div class="planet-values">
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-resource-label">Res</span><span class="planet-val-num">2</span>
+                                    </div>
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-influence-label">Inf</span><span class="planet-val-num">0</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="planet-block">
+                                <img src="planets/spire.png" style="width: 150px; height: 150px;">
+                                <div class="planet-name">Spire</div>
+                                <div class="planet-values">
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-resource-label">Res</span><span class="planet-val-num">2</span>
+                                    </div>
+                                    <div class="planet-val">
+                                        <span class="planet-val-label planet-influence-label">Inf</span><span class="planet-val-num">2</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <br />
+                        <div class="card-title">Promissory Note</div>
+                        <div class="promissory-card">
+                            <span class="timing-tag">Timing — After 1 of your non-fighter ships in the active
+                                system is destroyed during combat</span>
+                            <div class="promissory-note-name">Fracture</div>
+                            <div class="ability-text">
+                                Place a number of fighters up to the cost of the destroyed ship in that unit’s system.
+                                Then, return this card to the Crystellum player.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card">
+                        <div class="card-title">Unique Units</div>
+                        <div class="unit-block">
+                            <div class="unit-name">The Fractal</div>
+                            <div class="unit-type">Flagship</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">8</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">7×2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Move</span><span class="unit-stat-val">1</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Capacity</span><span class="unit-stat-val">4</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Sustain Damage</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                <strong>When this unit is destroyed:</strong><br><br>You may return a number of captured
+                                fighters from your
+                                faction sheet up to the capacity value of this unit to place 1 ship in this system with
+                                a cost up to the amount of fighters returned.
+                            </div>
+                        </div>
+                        <div class="unit-block">
+                            <div class="unit-name">Shard Swarm (Breakthrough Unit)</div>
+                            <div class="unit-type">Fighter</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">1x2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">8</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Move</span><span class="unit-stat-val">3</span>
+                                </div>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                This unit may move without being transported. Fighters in excess of your capacity count
+                                against your fleet limit. When this unit is destroyed, capture it. At the start of your
+                                turn, you may place 1 fighter from your reinforcements in any system that contains a
+                                planet you control.
+                            </div>
+                        </div>
+
+                        <div class="unit-block mech-unit">
+                            <div class="unit-name">Refractum</div>
+                            <div class="unit-type">Mech</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">6</span>
+                                </div>
+                            </div>
+                            <div class="unit-abilities">
+                                <span class="unit-ability-tag">Sustain Damage</span>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                <strong><em>DEPLOY:</em></strong>
+                                <br><br>At the start of ground combat, you may return 2 captured fighters to place 1
+                                mech from your reinforcements on that planet.
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">Technologies</div>
+                        <div class="tech-block tech-blue">
+                            <div class="tech-name">Resonance Drive</div>
+                            <div class="tech-prereq">
+                                Prerequisites: [<img class="tech-prereq-icon tech-prereq-blue" src="images/blue-tech.png" alt="blue prerequisite"><img class="tech-prereq-icon tech-prereq-blue" src="images/blue-tech.png" alt="blue prerequisite">]
+                            </div>
+                            <div class="tech-text">
+                                <strong>After you activate a system:</strong><br><br>You may exhaust this card and destroy 1 of your
+                                non-fighter ships on
+                                the board to apply +1 to the move value of a number of ships equal to the cost of the
+                                destroyed ship until the end of this tactical action.
+                            </div>
+                        </div>
+                        <div class="tech-block tech-yellow">
+                            <div class="tech-name">Atomization</div>
+                            <div class="tech-prereq">
+                                Prerequisites: [<img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite">]
+                            </div>
+                            <div class="tech-text">
+                                <strong>At the start of your turn:</strong><br><br>You may exhaust this card and destroy
+                                1 of your non-fighter
+                                ships with a cost of up to 4 to capture a number of fighters from the supply equal to
+                                the cost of the destroyed ship.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid three-col">
+                    <div class="card agent-card">
+                        <img src="leaders/CrystellumAgent.png">
+                        <div class="card-title">Agent — Shardwright Veyla</div>
+                        <div class="ability-name" style="margin-bottom: 8px">
+                            Fleet Control
+                        </div>
+                        <div class="ability-text">
+                            <strong>After a player moves ships into the active system:</strong>
+                            <br><br>You may exhaust this card to
+                            allow that player to place a number of fighters from their
+                            reinforcements in that system up to the number of
+                            non-fighter ships there. If that player was another player, capture that many fighters from
+                            the supply.
+                        </div>
+                    </div>
+                    <div class="card commander-card">
+                        <img src="leaders/CrystellumCommander.png">
+                        <div class="card-title">Commander — High Architect Lumina</div>
+                        <div class="ability-name" style="margin-bottom: 8px">
+                            Lightkeeper
+                        </div>
+                        <div class="ability-text">
+                            <em>Unlock: Have 12 fighters on the game board.</em><br><br><strong>When you produce
+                                fighters:</strong><br><br>You may place them in any system that contains 1 or more of
+                            your ships, your command token,
+                            and no other player’s ships.
+                        </div>
+                    </div>
+                    <div class="card hero-card">
+                        <img src="leaders/CrystellumHero.png">
+                        <div class="card-title">Hero — Facet</div>
+                        <div class="ability-name" style="margin-bottom: 8px; text-align: center;">
+                            Hive Mind Nexus <br>· <br>MIRROR — INFINITE REFLECTIONS
+                        </div>
+                        <div class="ability-text">
+                            <strong><em>ACTION:</em></strong>
+                            <br><br>Return any number of captured fighters from your faction sheet to place
+                            any number of units in any systems that contain at least 1 of your ships with a total cost
+                            of up to the amount of fighters returned. Then, purge this card.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid full">
+                    <div class="breakthrough-card">
+                        <div class="card-title">Breakthrough</div>
+                        <div class="breakthrough-name">Will of the Many</div>
+                        <span class="synergy-tag">Synergy — <span class="synergy-icons"><img class="synergy-pair-icon" src="images/SynergyBlueLeft.png" alt="blue synergy"><img class="synergy-pair-icon" src="images/SynergyRedRight.png" alt="red synergy"></span></span>
+                        <div class="ability-text">
+                            If you have the Fighter II unit upgrade technology. Flip this card and place it on top of
+                            Fighter II.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid">
+                    <div class="card faction-components-card">
+                        <div class="card-title">Faction-Specific Components</div>
+                        <div class="ability-text">No additional faction-specific components.</div>
+                    </div>
+                    <div class="card">
+                        <div class="card-title">Starting Fleet</div>
+                        <div class="starting-grid">
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Carrier
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Dreadnought
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                4 Fighters
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                3 Infantry
+                            </div>
+                            <div class="starting-item">
+                                <div class="starting-dot"></div>
+                                1 Space Dock
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card monument-card">
+                    <div class="card-title">Monument</div>
+                    <div class="monument-subtitle">To be used with the Monuments+ expansion</div>
+                    <img class="monument-image" src="monuments/crystellum monument.png" alt="Crystellum monument">
+                </div>
+
+                <div class="card">
+                    <div class="card-title">Lore</div>
+                    <div class="lore-text">
+                        Far from the crowded lanes of commerce and conquest, amid systems
+                        shaped by crystalline matter and refracted light, the Crystellum
+                        Collective endured in silence. While other civilizations rose
+                        quickly and fell just as fast beneath the weight of ambition, the
+                        Crystellum turned inward. They refined thought as a material,
+                        grinding away excess until only function remained.<br /><br />Their
+                        earliest history is marked by division. Once, they argued,
+                        competed, and warred as all thinking beings do. It was during a
+                        prolonged period of collapse that a solution emerged. Minds were
+                        linked through living crystalline structures, grown rather than
+                        constructed, allowing thought to be shared without distortion.
+                        What began as an emergency measure soon proved transformative.<br /><br />The
+                        Crystellum recognize no singular ruler. Power is expressed through
+                        the Faceted Will, a distributed convergence that determines
+                        outcomes with quiet finality. To external observers, this
+                        produces an unsettling stillness. Fleets deploy without
+                        announcement. Borders change without proclamation. Resistance is
+                        not crushed in anger, but corrected with patience. Conflicts
+                        against the Collective often end before their adversaries
+                        comprehend that a decisive moment has passed.<br /><br />Throughout
+                        the long centuries of imperial dominance, the Crystellum remained
+                        distant. They observed the rise of galactic authority with
+                        careful attention, noting the inefficiencies inherent in
+                        centralized power and the slow decay that followed. When that
+                        authority fractured and the galaxy descended into open struggle,
+                        the Collective did not react in haste. This outcome had already
+                        been accounted for.<br /><br />Now, as ancient powers contend and
+                        new claimants grasp for stability, the Crystellum advance with
+                        deliberate certainty. Systems brought into alignment grow orderly
+                        and predictable. Disorder fades. Production becomes precise.
+                        Unrest diminishes until it no longer requires response. Many
+                        worlds accept this transformation willingly, exchanging autonomy
+                        for permanence. Those that refuse find themselves isolated,
+                        anticipated, and rendered inconsequential.<br /><br />The
+                        Collective bears no hatred toward its rivals, nor any desire for
+                        acclaim. Other civilizations are regarded as unstable
+                        configurations that will, in time, require adjustment. To the
+                        Crystellum, the galaxy is not a war to be won, but a structure
+                        still awaiting completion.<br /><br />As struggles intensify and
+                        old authorities vanish into memory, the Collective continues its
+                        work. All conflicts, they believe, are temporary.
+                    </div>
+                </div>
+                <section class="card faq-card">
+                    <div class="card-title">FAQ</div>
+                    <div class="ability-text">No faction-specific FAQ entries have been added yet.</div>
+                </section>
+            </div></main>
+        <footer>
+        <p>
+            ✦ Deep Reaches - A fan expansion for Twilight Imperium 4th Edition ✦
+        </p>
+        <p style="margin-top: 8px; font-size: 0.55rem">
+            This is a fan-made expansion. Twilight Imperium is a product of
+            Fantasy Flight Games.
+        </p>
+    </footer>
+    </div>
+    <script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Reaches — The J'nahfa Bloom</title>
+    <base href="../">
+    <link rel="icon" type="image/x-icon" href="images/faction-pack-icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="starfield"></div>
+    <div class="nebula"></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <nav class="site-menu" id="site-menu" aria-label="Site sections">
+        <a class="active" href="index.html">Factions</a>
+        <a class="" href="relics.html">Relics</a>
+        <a class="" href="explores.html">Explores</a>
+    </nav>
+    <div class="site-wrapper">
+        <header>
+            <p class="header-ornament">✦ Fan Expansion ✦</p>
+            <h1>Deep Reaches</h1>
+            <p class="subtitle">
+                A fan expansion for Twilight Imperium 4th Edition
+            </p>
+            <div class="header-divider">
+                <div class="diamond"></div>
+            </div>
+        </header>
+        <nav class="faction-nav">
+        <a class="faction-tab" href="factions/architects-of-ta.html">The Architects of Ta</a>
+        <a class="faction-tab" href="factions/ashen-legion.html">The Ashen Legion</a>
+        <a class="faction-tab" href="factions/ossyra.html">The Choir of Ossyra</a>
+        <a class="faction-tab" href="factions/crystellum.html">The Crystellum</a>
+        <a class="faction-tab" href="factions/deep.html">The Deep</a>
+        <a class="faction-tab" href="factions/dreaming-throne.html">The Dreaming Throne</a>
+        <a class="faction-tab" href="factions/iron-tide.html">The Iron Tide</a>
+        <a class="faction-tab" href="factions/jnahfa-bloom.html">The J'nahfa Bloom</a>
+        <a class="faction-tab" href="factions/netrunners.html">The Kha'Zyrr Net-Runners</a>
+        <a class="faction-tab" href="factions/migo.html">Mi-Go Yth</a>
+        <a class="faction-tab" href="factions/natau.html">The Natau Priesthood</a>
+        <a class="faction-tab" href="factions/valhavn.html">The Valhavn Star-Reavers</a>
+    </nav><main class="faction-display"><div class="faction-panel active" id="panel-bloom">
+        <div class="faction-hero" style="--faction-color: rgba(166, 37, 61, 0.12)">
+            <div class="faction-hero-inner">
+                <img src="images/bloom-icon.png" width="150px">
+                <h2 class="faction-name">The J'nahfa Bloom</h2>
+                <p class="faction-quote">“Nothing living is ever truly alone.” — J’nahfa proverb</p>
+                <div class="faction-stats">
+                    <div class="stat-item"><span class="stat-label">Commodities</span><span class="stat-value">2</span>
+                    </div>
+                    <div class="stat-item"><span class="stat-label">Home System</span><span class="stat-value">J’nahfa —
+                            3/3</span></div>
+                    <div class="stat-item"><span class="stat-label">Starting Tech</span><span class="stat-value">Choose
+                            1 <span class="tech-badge tech-red">Red</span> or <span
+                                class="tech-badge tech-green">Green</span> technology with no prerequisites</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-grid">
+            <div class="card">
+                <div class="card-title">Faction Abilities</div>
+                <div class="ability-block">
+                    <div class="ability-name">Sporefall</div>
+                    <div class="ability-text"><strong>Once per strategic action, after another player resolves the secondary ability of one of your strategy cards:</strong><br><br>You may place 1 infantry from your reinforcements into coexistence on a non-home planet that player controls.</div>
+                </div>
+                <div class="ability-block">
+                    <div class="ability-name">Strain Dispersal</div>
+                    <div class="ability-text"><strong>During setup:</strong><br><br>Gain your 3 strain cards and place
+                        them in your
+                        reinforcements. While your units are coexisting on a planet with a trait, place the
+                        corresponding card in your play area dormant side up. While you are coexisting on 2 or more
+                        planets with the same trait, flip the corresponding card to its active side.</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-title">Home System</div>
+                <div class="home-system">
+                    <div class="planet-block">
+                        <img src="planets/jnahfa.png" width="150px" height="150px">
+                        <div class="planet-name">J’nahfa</div>
+                        <div class="planet-values">
+                            <div class="planet-val"><span class="planet-val-label planet-resource-label">Res</span><span
+                                    class="planet-val-num">3</span></div>
+                            <div class="planet-val"><span class="planet-val-label planet-influence-label">Inf</span><span
+                                    class="planet-val-num">3</span></div>
+                        </div>
+                        <p class="planet-flavor">“Its continents breathe in rhythm, fed by root systems older than
+                            recorded history.”</p>
+                    </div>
+                </div><br>
+                <div class="card-title">Promissory Note</div>
+                <div class="promissory-card">
+                    <div class="timing-tag">Timing - Action</div>
+                    <div class="promissory-note-name">Starter Culture</div>
+                    <div class="ability-text">You and another player may agree to place 1 infantry from each of your
+                        reinforcements into coexistence on a non-home planet the other player controls that contains
+                        their ground forces. At the start of the status phase, return this card to the J'nahfa player.
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-grid">
+            <div class="card">
+                <div class="card-title">Unique Units</div>
+                <div class="unit-block">
+                    <div class="unit-name">Mother-of-Millions</div>
+                    <div class="unit-type">Flagship</div>
+                    <div class="unit-text" style="margin-top: 8px;">Apply +1 to the combat rolls of this unit for each
+                        dormant strain card in
+                        your play area, and roll 1 additional die for each active strain card in your play area.</div>
+                    <div class="unit-stats">
+                        <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                class="unit-stat-val">8</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                class="unit-stat-val">7x2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Move</span><span
+                                class="unit-stat-val">1</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Capacity</span><span
+                                class="unit-stat-val">3</span></div>
+                    </div>
+                    <div class="unit-abilities">
+                        <span class="unit-ability-tag">Sustain Damage</span>
+                    </div>
+                </div>
+                <div class="unit-block">
+                    <div class="unit-name">Zygomycete I</div>
+                    <div class="unit-type">Cruiser</div>
+                    <div class="unit-stats">
+                        <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                class="unit-stat-val">2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                class="unit-stat-val">7</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Move</span><span
+                                class="unit-stat-val">2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Capacity</span><span
+                                class="unit-stat-val">1</span></div>
+                    </div>
+                </div>
+                <div class="unit-block mech-unit">
+                    <div class="unit-name">Mycelotitan</div>
+                    <div class="unit-type">Mech</div>
+                    <div class="unit-text" style="margin-top: 8px;"><strong>During a ground combat in which you are the
+                            defender:</strong><br><br>If your units
+                        participating in that combat stopped coexisting during this action, apply +1 to this unit's
+                        combat rolls during this combat.</div>
+                    <div class="unit-stats">
+                        <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                class="unit-stat-val">2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                class="unit-stat-val">6</span></div>
+                    </div>
+                    <div class="unit-abilities">
+                        <span class="unit-ability-tag">Sustain Damage</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-title">Technologies</div>
+                <div class="tech-block tech-green">
+                    <div class="tech-name">Hyphal Migration</div>
+                    <div class="tech-prereq">Prerequisites: [<img class="tech-prereq-icon tech-prereq-green" src="images/green-tech.png" alt="green prerequisite"><img class="tech-prereq-icon tech-prereq-green" src="images/green-tech.png" alt="green prerequisite">]</div>
+                    <div class="tech-text"><strong>After another player commits units to a planet you do not control in
+                            or
+                            adjacent to a non-home planet you control containing your ground forces:</strong><br><br>You
+                        may exhaust this
+                        card to place 1 infantry from your reinforcements into coexistence on that planet.</div>
+                </div>
+                <div class="tech-block">
+                    <div class="tech-name">Zygomycete II</div>
+                    <div class="unit-type">Cruiser</div>
+                    <div class="tech-prereq">Prerequisites: [<img class="tech-prereq-icon tech-prereq-green" src="images/green-tech.png" alt="green prerequisite"><img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite"><img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite">]</div>
+                    <div class="unit-stats">
+                        <div class="unit-stat"><span class="unit-stat-label">Cost</span><span
+                                class="unit-stat-val">2</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Combat</span><span
+                                class="unit-stat-val">6</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Move</span><span
+                                class="unit-stat-val">3</span></div>
+                        <div class="unit-stat"><span class="unit-stat-label">Capacity</span><span
+                                class="unit-stat-val">1</span></div>
+                    </div>
+                    <div class="unit-abilities">
+                        <span class="unit-ability-tag">Sustain Damage</span>
+                    </div>
+                    <div class="tech-text" style="margin-top: 8px;"><strong>If the active system contains 1 or more of
+                            your coexisting units:</strong><br><br>This unit
+                        can move through systems that contain other players' ships. </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-grid three-col">
+            <div class="card agent-card">
+                <img src="leaders/BloomAgent.png">
+                <div class="card-title">Agent — Oo’ka</div>
+                <div class="ability-name">The Gardener</div>
+                <div class="ability-text"><strong><em>ACTION:</em></strong><br><br>Exhaust this card and choose a
+                    player. That player may ready 1
+                    planet they control that contains 1 or more of their gorund forces. If that player was another player, you may place 1 infantry into coexistence on that planet.</div>
+                <div class="ability-flavor">“A willing host always bears the richest fruit.”</div>
+            </div>
+            <div class="card commander-card">
+                <img src="leaders/BloomCommander.png">
+                <div class="card-title">Commander — Vaa’kul</div>
+                <div class="ability-name">Root-Speaker</div>
+                <div class="ability-text"><em>Unlock: Have units coexisting on 1 cultural, 1 hazardous, and 1 industrial
+                        planet.</em><br><br><strong>When another player commits units to a planet containing your ground
+                        forces:</strong><br><br>You may move up to 1 ground force from either an adjacent planet or a
+                    planet you are
+                    coexisting on onto that planet.</div>
+                <div class="ability-flavor">“A root severed in one place still drinks from another.”</div>
+            </div>
+            <div class="card hero-card">
+                <img src="leaders/BloomHero.png">
+                <div class="card-title">Hero — Tref’ka</div>
+                <div class="ability-name">The Blight · Fungal Bloom — Rapid Dispersal</div>
+                <div class="ability-text"><strong><em>ACTION:</em></strong><br><br>For each planet your units are
+                    coexisting on that contains 2 or
+                    more of your ground forces, you may place 1 infantry from your reinforcements into coexistence on a
+                    non-home planet in or adjacent to that system. Then, purge this card. </div>
+                <div class="ability-flavor">“Bloom.”</div>
+            </div>
+        </div>
+
+        <div class="section-grid full">
+            <div class="breakthrough-card">
+                <div class="card-title">Breakthrough</div>
+                <div class="breakthrough-name">Mycelial Bridges</div>
+                <span class="synergy-tag">Synergy — <span class="synergy-icons"><img class="synergy-pair-icon" src="images/SynergyGreenLeft.png" alt="green synergy"><img class="synergy-pair-icon" src="images/SynergyYellowRight.png" alt="yellow synergy"></span></span>
+                <div class="ability-text">
+                    <strong>After you produce 1 or more infantry:</strong><br><br>You may place up to 1 of the produced
+                    infantry into
+                    coexistence on a planet containing your coexisting units.
+                    <br><br>Your infantry tokens on planets they are coexisting on do not need to be accompanied by your plastic pieces.
+                </div>
+            </div>
+        </div>
+
+        <div class="section-grid">
+            <div class="card faction-components-card">
+                <div class="card-title">Faction-Specific Components</div>
+                <div class="ability-block">
+                    <div class="ability-name">Neurotropic Dormant</div>
+                    <div class="ability-text">The amount of action cards you can have in your hand is increased by 1.
+                    </div>
+                </div>
+                <div class="ability-block">
+                    <div class="ability-name">Neurotropic Active</div>
+                    <div class="ability-text">The amount of action cards you can have in your hand is increased by
+                        2.<br><br><strong>When a player whose planet you are coexisting on draws an action
+                            card:</strong><br><br>You may exhaust this card to draw 1 action card.</div>
+                </div>
+                <div class="ability-block">
+                    <div class="ability-name">Rhizomatic Dormant</div>
+                    <div class="ability-text">Your commodity value is increased by 1.</div>
+                </div>
+                <div class="ability-block">
+                    <div class="ability-name">Rhizomatic Active</div>
+                    <div class="ability-text">Your commodity value is increased by 2.<br><br><strong>When a player whose
+                            planet you are coexisting on replenishes their commodities:</strong><br><br>You may gain 1
+                        commodity, or convert 1 commodity to a trade good.</div>
+                </div>
+                <div class="ability-block">
+                    <div class="ability-name">Carnivorous Dormant</div>
+                    <div class="ability-text"><strong>Once per ground combat, after 1 or more of your opponents infantry
+                            are destroyed:</strong><br><br>You may place 1 infantry from your reinforcements on that
+                        planet.</div>
+                </div>
+                <div class="ability-block">
+                    <div class="ability-name">Carnivorous Active</div>
+                    <div class="ability-text"><strong>Once per ground combat, after 1 or more of your opponents infantry
+                            are destroyed:</strong><br><br>You may place 1 infantry from your reinforcements on that
+                        planet.<br><br>Apply +1 to your infantry's combat rolls while you are the defender.</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-title">Starting Fleet</div>
+                <div class="starting-grid">
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        3 Cruisers
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        1 Fighters
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        3 Infantry
+                    </div>
+                    <div class="starting-item">
+                        <div class="starting-dot"></div>
+                        1 Space Dock
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card monument-card">
+            <div class="card-title">Monument</div>
+            <div class="monument-subtitle">To be used with the Monuments+ expansion</div>
+            <img class="monument-image" src="monuments/jnahfa monument.png" alt="J'nahfa Bloom monument">
+        </div>
+
+        <div class="card">
+            <div class="card-title">Lore</div>
+            <div class="lore-text">
+                The Lazax surveyors who first logged J’nahfa gave it three lines in the imperial registry: Cinder world.
+                Lifeless. No further survey warranted. The entry stood unrevised through the long centuries of the
+                empire, and it was wrong the entire time.
+                <br><br>Beneath the black crust, in the cold aquifers and the ash-choked deep, something had been
+                growing since
+                before the Lazax learned to write. It had no cities and sent no signals. It had no hunger for the sky.
+                It had only patience, and over unmeasured ages its threads wove through every fault and vent of the
+                planet until the world itself was one slow, sprawling mind. From that mind, season by season, rose the
+                people who would call themselves J’nahfa.
+                <br><br>The early J’nahfa did not know loneliness, because they had no way to conceive of it. Every
+                sensation
+                and every memory was carried into the ground and shared out again. When a J’nahfa died, no one mourned,
+                for nothing had been lost; within a season her knowledge lived in every child. They had no word for
+                ownership. They had no word for exile. They had no word for stranger, and that last absence would one
+                day cost them dearly.
+                <br><br>For ages beyond counting the world dreamed on, and the galaxy never noticed. Then the Twilight
+                Wars
+                broke the Lazax, and the wreckage of that collapse began to fall. A dying warship, burning out of orbit
+                from some battle no J’nahfa ever saw, drove itself into the crust of the homeworld. The web closed
+                around the hulk as it had closed around every other dead thing, and for the first time it tasted
+                something that was not of the world: alloy and alien tissue, the last recorded thoughts of a crew that
+                had died far from anyone who knew them.
+                <br><br>From that single meal the J’nahfa learned of the stars, of the war, and of the unbearable fact
+                that
+                whole peoples lived and died alone, their knowledge scattered into the void and lost. The web fell
+                silent for what the J’nahfa now call the Long Mourning. It had never known grief, and it did not know
+                how to carry it. When the silence ended, it ended with a single resolve, passed from root to root across
+                the whole of the planet: no one should end unshared.
+                <br><br>The Reaching began soon after. The J’nahfa grew seed-ships of living timber and fused ash and
+                loosed
+                them into a galaxy that was still burning. They found the empire’s ruins everywhere: orphaned colonies
+                cut off from their trade routes, stations running on the last of their reserves, worlds stripped of the
+                order that had fed them. The Bloom went to these places the way the web had always gone to ruin,
+                quietly, patiently, and to stay.
+                <br><br>The colony on Karveth is the one most often cited. Its mining guilds had been starving for a
+                generation
+                when the J’nahfa slipped into the abandoned lower galleries and began to work the dead tailings into
+                soil. Within five years Karveth was feeding itself. Within twenty, its people were healthier, wealthier,
+                and by every measure the guilds could devise, content. Within forty, no one on Karveth could say who had
+                invited the J’nahfa in. The surviving records disagree. The J’nahfa say it does not matter, and mean it.
+                This is the heart of the quarrel between the Bloom and its neighbors. The J’nahfa insist that they
+                always ask. They ask once, in the old way, and wait. But a mind raised inside a web where nothing was
+                ever separate treats silence as welcome, hesitation as welcome, even anger as welcome, because anger is
+                only fear that has not yet been understood. They cannot imagine that a being might truly wish to remain
+                alone. When a world refuses them, they do not retreat. They wait, with perfect courtesy, beside the
+                foundations. A colony burned out of one place returns within a season from another, having learned from
+                the fire.
+                <br><br>On Mecatol Rex, the J’nahfa envoys speak softly and listen longer than any other delegation, and
+                they
+                ask for nothing, which unsettles the Council more than any demand could. Some powers court the Bloom as
+                the finest ally a struggling world could hope for. Others quarantine their own cellars and sealed holds,
+                and the Hacan traders of the outer lanes have a saying for it: They never ask you to give anything up.
+                That is how you know it is already gone.
+                <br><br>The J’nahfa bear every accusation without anger. They seek no throne, no tribute, and not even
+                obedience. The Lazax ruled the galaxy from a high and solitary seat, and the Bloom regards their fall as
+                a lesson learned at terrible cost: an empire built on distance is already dying. The J’nahfa intend
+                something else. They mean to become the soil the galaxy grows from, and to leave no one alone.
+                Whether that is salvation or surrender is a question every touched world must answer for itself, usually
+                after the roots have taken hold.
+            </div>
+        </div>
+        <section class="card faq-card">
+            <div class="card-title">FAQ</div>
+            <div class="ability-block">
+                <div class="ability-name">How does sporefall work?</div>
+                <div class="ability-text">When you exhaust one of your strategy cards, once per exhausted strategy card you own, if someone follows said strategy card, you may place an infantry into coexistence on one of their planets.</div>
+            </div>
+            <div class="ability-block">
+                <div class="ability-name">If you have neurotropic active readied during the status phase, when the "Draw Action Cards" part happens, can you exhaust it to draw a card?</div>
+                <div class="ability-text">Yes. As long as it was not exhausted beforehand. The "Draw Action Cards" part of the status phase occurs before the "Ready Cards" part, so you could exhaust it then immediately have it readied.</div>
+            </div>
+            <div class="ability-block">
+                <div class="ability-name">Can I coexist on a planet that does not contain another player's units, that is controlled by another player?</div>
+                <div class="ability-text">No, coexistence requires the presence of another player's unit on the target planet.</div>
+            </div>
+        </section>
+    </div></main>
+        <footer>
+        <p>
+            ✦ Deep Reaches - A fan expansion for Twilight Imperium 4th Edition ✦
+        </p>
+        <p style="margin-top: 8px; font-size: 0.55rem">
+            This is a fan-made expansion. Twilight Imperium is a product of
+            Fantasy Flight Games.
+        </p>
+    </footer>
+    </div>
+    <script src="site.js"></script>
+</body>
+</html>
