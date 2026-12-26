@@ -497,14 +497,22 @@
             margin-top: 24px;
         }
 
+        .monument-link {
+            color: #d4af37;
+        }
+
+        .monument-link:hover {
+            color: #fde8a7;
+        }
+
         .monument-card {
             margin-bottom: 40px;
         }
 
         .monument-subtitle {
-            margin: -6px 0 0 16px;
+            margin: -2px 0 0 0px;
             color: var(--text-secondary);
-            font-size: 0.82rem;
+            font-size: 0.6rem;
             font-style: italic;
         }
 
@@ -514,6 +522,37 @@
             max-width: 600px;
             height: auto;
             margin: 18px auto 0;
+        }
+
+        .monument-details {
+            margin: 18px auto 0;
+            max-width: 600px;
+            padding: 16px;
+            border: 1px solid var(--border-gold);
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .monument-detail-row + .monument-detail-row {
+            margin-top: 12px;
+        }
+
+        .monument-detail-label {
+            display: block;
+            color: var(--gold);
+            margin-bottom: 6px;
+        }
+
+        .monument-planet-types {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .monument-planet-icon {
+            width: 24px;
+            height: 24px;
+            object-fit: contain;
         }
 
         /* Starting-fleet cards should end at their content, not the height of the adjacent card. */
@@ -1223,6 +1262,70 @@
     grid-template-columns: 1fr;
     margin-top: 24px;
     border-top: 1px solid var(--border-gold);
+}
+
+.corner-note {
+    position: fixed;
+    top: 12px;
+    right: 16px;
+    z-index: 1000;
+    max-width: min(260px, 60vw);
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    text-align: right;
+}
+
+/* Add .hover-image to a block and put an img.hover-image-preview inside it. */
+.hover-image {
+    position: relative;
+}
+
+.hover-image-preview {
+    position: fixed;
+    z-index: 1001;
+    left: var(--preview-left, 0px);
+    top: var(--preview-top, 0px);
+    width: auto;
+    height: auto;
+    max-width: min(400px, 90vw);
+    max-height: 70vh;
+    object-fit: contain;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 150ms ease, visibility 150ms;
+}
+
+.hover-image-preview.is-visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.hover-image-preview.faction-sheet-preview {
+    width: 100vw;
+    max-width: 100vw;
+    max-height: 100vh;
+}
+
+/* Wrap multiple images in this class to display them side by side. */
+.hover-image-preview.hover-image-group {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    max-width: 90vw;
+}
+
+.hover-image-group img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: min(400px, calc((90vw - 8px) / 2));
+    max-height: 70vh;
+    object-fit: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hover-image-preview { transition: none; }
 }
 
 /* Paired artwork used in breakthrough synergy labels. */
