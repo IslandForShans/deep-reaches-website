@@ -65,26 +65,14 @@
                     <div class="card">
                         <div class="card-title">Faction Abilities</div>
                         <div class="ability-block">
-                            <div class="ability-name">Valhöll’s Call</div>
-                            <div class="ability-text"><strong>After 1 or more of your infantry are destroyed during a
-                                    round of
-                                    ground combat:</strong><br><br>You may place 1 infantry from your reinforcements on
-                                another planet you
-                                control that contains 1 of your PDS units.</div>
-                        </div>
-                        <div class="ability-block">
                             <div class="ability-name">Reave</div>
-                            <div class="ability-text"><strong>Once per action, after you win a ground combat on a
-                                    planet you
-                                    do not control:</strong><br><br>You may destroy each of your units on that planet to
-                                gain trade goods
-                                equal to that planet's resource and influence value combined; that combat ends in a draw.</div>
+                            <div class="ability-text"><strong>Once per turn, when you would gain control of a planet another player controls:</strong><br><br>You may instead move all of your ground forces on that planet to the space area to gain 1 command token and 2 trade goods. Otherwise, you may ready that planet.</div>
                         </div>
                         <div class="ability-block">
                             <div class="ability-name">Bloodlust</div>
                             <div class="ability-text"><strong>Once per action, after you commit ground forces to a
                                     planet during
-                                    a tactical action:</strong><br><br>If there are no units on that planet, you may
+                                    a tactical action:</strong><br><br>If there are no other player's units on that planet, you may
                                 resolve ground combat.
                             </div>
                         </div>
@@ -97,9 +85,9 @@
                                 <div class="planet-name">Valhavn</div>
                                 <div class="planet-values">
                                     <div class="planet-val"><span class="planet-val-label planet-resource-label">Res</span><span
-                                            class="planet-val-num">2</span></div>
-                                    <div class="planet-val"><span class="planet-val-label planet-influence-label">Inf</span><span
                                             class="planet-val-num">0</span></div>
+                                    <div class="planet-val"><span class="planet-val-label planet-influence-label">Inf</span><span
+                                            class="planet-val-num">2</span></div>
                                 </div>
                                 <p class="planet-flavor">“The oldest Bilröst still burns beneath its capital, a monument
                                     to the first road carved between worlds.”</p>
@@ -109,9 +97,9 @@
                                 <div class="planet-name">Vigrid</div>
                                 <div class="planet-values">
                                     <div class="planet-val"><span class="planet-val-label planet-resource-label">Res</span><span
-                                            class="planet-val-num">2</span></div>
+                                            class="planet-val-num">4</span></div>
                                     <div class="planet-val"><span class="planet-val-label planet-influence-label">Inf</span><span
-                                            class="planet-val-num">3</span></div>
+                                            class="planet-val-num">1</span></div>
                                 </div>
                                 <p class="planet-flavor">“Its plains are quiet now, but every stone bears the name of
                                     someone who once fought beneath its sky.”</p>
@@ -154,8 +142,8 @@
                                 <span class="unit-ability-tag">Space Cannon X</span>
                             </div>
                             <div class="unit-text" style="margin-top: 8px">
-                                <strong>When you roll SPACE CANNON:</strong><br><br>Treat each system that contains your
-                                PDS as adjacent to this system.<br><br>This unit’s SPACE CANNON is equal to 10 minus the
+                                <strong>When you roll for your unit's SPACE CANNON ability:</strong><br><br>Treat each system that contains your
+                                PDS as adjacent to this unit's system.<br><br>This unit’s SPACE CANNON is equal to 10 minus the
                                 number of your PDS units on the game board.
                             </div>
                         </div>
@@ -169,6 +157,21 @@
                             <div class="unit-abilities">
                                 <span class="unit-ability-tag">Space Cannon 6</span>
                                 <span class="unit-ability-tag">Planetary Shield</span>
+                            </div>
+                        </div>
+                        <div class="unit-block">
+                            <div class="unit-name">Úlfhéthnar (Breakthrough Unit)</div>
+                            <div class="unit-type">Infantry</div>
+                            <div class="unit-stats">
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Cost</span><span class="unit-stat-val">1x2</span>
+                                </div>
+                                <div class="unit-stat">
+                                    <span class="unit-stat-label">Combat</span><span class="unit-stat-val">7</span>
+                                </div>
+                            </div>
+                            <div class="unit-text" style="margin-top: 8px">
+                                After this unit is destroyed, you may place it on a planet in your home system or on another planet you control that contains 1 or more of your PDS units.
                             </div>
                         </div>
                         <div class="unit-block mech-unit">
@@ -193,19 +196,19 @@
                     </div>
                     <div class="card">
                         <div class="card-title">Technologies</div>
-                        <div class="tech-block tech-green">
-                            <div class="tech-name">Völundr Protocol</div>
-                            <div class="tech-prereq">Prerequisites: <img class="tech-prereq-icon tech-prereq-green" src="images/green-tech.png" alt="green prerequisite"><img class="tech-prereq-icon tech-prereq-green" src="images/green-tech.png" alt="green prerequisite"><img class="tech-prereq-icon tech-prereq-green" src="images/green-tech.png" alt="green prerequisite"></div>
-                            <div class="tech-text"><strong><em>ACTION:</em></strong><br><br>Exhaust this card to ready a
-                                planet that contains one of your
-                                PDS units. After you win a ground combat, ready this card.</div>
+                        <div class="tech-block tech-red">
+                            <div class="tech-name">Hugin's Hammer</div>
+                            <div class="tech-prereq">Prerequisites: <img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite"><img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite"></div>
+                            <div class="tech-text">
+                                <strong>At the start of a ground combat on a planet containing 1 or more of your PDS units:</strong><br><br>You may exhaust this card to roll those unit’s SPACE CANNON against your opponent’s units on that planet.
+                            </div>
                         </div>
                         <div class="tech-block">
                             <div class="tech-name">Bilröst II</div>
                             <div class="tech-prereq">Prerequisites: <img class="tech-prereq-icon tech-prereq-red" src="images/red-tech.png" alt="red prerequisite"><img class="tech-prereq-icon tech-prereq-yellow" src="images/yellow-tech.png" alt="yellow prerequisite"></div>
                             <div class="unit-type">PDS</div>
                             <div class="unit-abilities">
-                                <span class="unit-ability-tag">Space Cannon 4</span>
+                                <span class="unit-ability-tag">Space Cannon 5</span>
                                 <span class="unit-ability-tag">Planetary Shield</span>
                             </div>
                             <div class="tech-text" style="margin-top: 8px;">You may use the unit's SPACE CANNON against ships in adjacent systems.<br><br><strong>During the "Commit Ground Forces"
@@ -231,12 +234,8 @@
                         <img src="leaders/ValhavnCommander.png">
                         <div class="card-title">Commander — Styrmir Ragnarsson</div>
                         <div class="ability-name">Fylkir</div>
-                        <div class="ability-text"><em>Unlock: Have 3 infantry on each of 3 planets that contain your PDS
-                                units.</em><br><br><strong>When you roll for your infantry’s text
-                                ability:</strong><br><br>Add +X to the result
-                            of each die, where X is the number of PDS units you have on the game board.<br><br>Other
-                            players
-                            cannot use their units SPACE CANNON ability against your infantry.
+                        <div class="ability-text"><em>Unlock: Have 3 infantry on each of 2 planets in different systems that contain your PDS
+                                units.</em><br><br><strong>After you roll for your units SPACE CANNON ability:</strong><br><br>You may reroll any amount of those dice.<br><br>Other players cannot use SPACE CANNON against your ground forces.
                         </div>
                         <div class="ability-flavor">“Fylking stendur sem einn maður, og enginn fellur einn.”</div>
                     </div>
@@ -256,11 +255,10 @@
                 <div class="section-grid full">
                     <div class="breakthrough-card">
                         <div class="card-title">Breakthrough</div>
-                        <div class="breakthrough-name">Yggdrasil Cannon</div>
-                        <span class="synergy-tag">Synergy — <span class="synergy-icons"><img class="synergy-pair-icon" src="images/SynergyRedLeft.png" alt="red synergy"><img class="synergy-pair-icon" src="images/SynergyBlueRight.png" alt="blue synergy"></span></span>
+                        <div class="breakthrough-name">Valhöll's Call</div>
+                        <span class="synergy-tag">Synergy — <span class="synergy-icons"><img class="synergy-pair-icon" src="images/SynergyRedLeft.png" alt="red synergy"><img class="synergy-pair-icon" src="images/SynergyGreenRight.png" alt="green synergy"></span></span>
                         <div class="ability-text">
-                            <strong>After 1 or more of your units produces a hit during SPACE CANNON OFFENSE in a system
-                                containing your ships:</strong><br><br>You may cancel 1 of those hits to move 1 ship in that system into the active system, ignoring movement restrictions.
+                            If you have the Infantry II technology, flip this card and place it on top of Infantry II.
                         </div>
                     </div>
                 </div>
@@ -318,6 +316,22 @@
                         </div>
                         <div class="unit-abilities">
                             <span class="unit-ability-tag">Space Cannon 5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-grid full">
+                    <div class="card">
+                        <div class="card-title">3rd Faction Technology <div class="monument-subtitle">- To be used with the <a class="monument-link" href="https://discord.com/channels/743629929484386395/1561004171522605096">"Restrategising"</a> homebrew by Zackkyew</div></div>
+                        <div class="tech-block tech-blue hover-image" style="margin-top: 12px">
+                            <div class="tech-name">Týr's Spear</div>
+                            <div class="tech-prereq">
+                                Prerequisites: <img class="tech-prereq-icon tech-prereq-blue"
+                                    src="images/blue-tech.png" alt="blue prerequisite">
+                            </div>
+                            <div class="tech-text">
+                                <strong>After 1 or more of your units produces a hit during SPACE CANNON OFFENSE in a system containing your ships:</strong><br><br>You may cancel 1 of those hits to move 1 ship from an adjacent system containing one or more of your PDS units into the active system, ignoring movement restrictions.
+                            </div>
                         </div>
                     </div>
                 </div>
